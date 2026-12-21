@@ -1,0 +1,55 @@
+body{background:var(--canvas,#0b0b0a);color:var(--text,#f5f4ef);margin:0;font-family:var(--reading)}
+.about-layout{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(220px,1fr);column-gap:clamp(64px,8vw,132px);row-gap:clamp(44px,5vw,76px);margin:clamp(52px,6vw,96px) auto clamp(112px,11vw,176px);padding-inline:0}
+.profile-heading{grid-column:1/-1;display:flex;align-items:center;gap:clamp(14px,1.3vw,24px);--portrait:clamp(52px,5.5vw,84px)}
+.profile-heading h1{font-size:clamp(44px,5vw,76px);font-weight:510;letter-spacing:-.04em;line-height:1;margin:0}
+.bio{max-width:42em;font-size:clamp(16px,1.22vw,19px);line-height:1.88;min-width:0}
+.bio h2{display:flex;align-items:center;gap:.52em;font-size:1.22em;font-weight:530;line-height:1.45;margin:0 0 1.1em}
+.bio h2 svg{display:block;width:.85em;height:.85em;flex:none;fill:currentColor;color:#ff3424}
+.bio p{margin:0;text-wrap:pretty!important}
+.bio p+p{margin-top:1.45em}
+.bio p+h2{margin-top:3.4em}
+.bio a,.about-facts a{color:inherit;text-decoration:none}
+.bio a:hover,.about-facts a:hover{color:#ff594b}
+.bio a:focus-visible,.about-facts a:focus-visible{outline:1px solid currentColor;outline-offset:4px}
+html:lang(zh) .bio{letter-spacing:.025em}
+html:lang(en) .bio{line-height:1.75}
+.about-facts{align-self:start;font-size:14px;line-height:1.8;min-width:0}
+.about-facts dl,.about-facts dd{margin:0}
+.about-facts dl>div+div{margin-top:2.5rem}
+.about-facts dt{color:var(--secondary,#aaa9a4);font-size:12px;margin-bottom:.65em}
+.about-facts dd{overflow-wrap:break-word}
+.about-facts .contact-icons{justify-content:flex-start;gap:14px}
+#about-contact{min-height:44px}
+@media(max-width:1200px){.about-layout{column-gap:7vw}}
+@media(max-width:760px){.about-layout{grid-template-columns:minmax(0,1fr);margin:42px 24px 112px;row-gap:38px}.profile-heading{grid-column:auto}.bio{font-size:16px;line-height:1.85}.bio p+h2{margin-top:2.8em}.about-facts{font-size:14px;padding-top:12px}.about-facts dl{display:grid;grid-template-columns:1fr 1fr;gap:30px 24px}.about-facts dl>div+div{margin-top:0}.about-facts dt{font-size:12px}.about-facts dd{line-height:1.9}}
+@media(max-width:380px){.about-layout{margin-inline:20px}.about-facts dl{grid-template-columns:1fr;gap:26px}}
+
+/* Original eight-part outline. Restrict the drawing to the outer margin of the text column. */
+body::before{
+ content:"";position:absolute;top:calc(var(--nav-h) + 3.1vw);right:0;
+ width:min(45vw,825px);height:min(45vw,825px);pointer-events:none;
+ background:url(outline.svg) top left/100% 100% no-repeat;
+ opacity:.19;mask-image:linear-gradient(104deg,transparent 2%,#0008 30%,#000 70%),linear-gradient(#000 15%,transparent 95%);mask-composite:intersect
+}
+.about-layout{position:relative}
+@media(max-width:760px){
+ body::before{top:calc(var(--nav-h) + 22px);width:47vw;height:min(47vw,194px);background-size:100% auto;opacity:.24}
+}
+
+/* A quarter turn of the same drawing in the opposite margin. */
+body::after{
+ content:"";position:absolute;left:0;top:clamp(490px,54svh,780px);
+ width:min(41vw,980px);aspect-ratio:1;pointer-events:none;
+ background:url(outline.svg) center/contain no-repeat;
+ transform:translateX(-27%) rotate(90deg);
+ opacity:.2;
+ mask-image:linear-gradient(to top,#000 34%,#0002 76%,transparent 100%),linear-gradient(to right,transparent,#000 16%,#000 60%,transparent 94%);
+ mask-composite:intersect;
+}
+.about-layout{z-index:1}
+@media(max-width:1500px){
+ body::after{transform:translateX(-52%) rotate(90deg);opacity:.14;top:62svh}
+}
+@media(max-width:760px){
+ body::after{width:80vw;top:70svh;opacity:.11;transform:translateX(-45%) rotate(90deg)}
+}

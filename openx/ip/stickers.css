@@ -1,0 +1,40 @@
+#ox #stickers{
+ --columns:6;--gutter:clamp(16px,2.6vw,58px);--rows:clamp(24px,3vw,64px);
+ margin-top:var(--gap);scroll-margin-top:clamp(92px,10vw,160px)
+}
+#ox .sticker-intro{display:grid;grid-template-columns:1fr 2fr auto;gap:var(--gutter);align-items:start;margin-bottom:clamp(26px,3.25vw,64px)}
+#ox .sticker-intro h3{margin:0}
+#ox .sticker-intro p{color:var(--secondary);font-weight:430;max-width:32em;line-height:1.75}
+#ox .sticker-tools{display:flex;align-items:center;gap:clamp(16px,1.6vw,32px);margin-block:-.35em}
+#ox .sticker-run,#ox .sticker-open{display:flex;align-items:center;justify-content:center;height:44px;transition:color .2s;font-size:.93em}
+#ox .sticker-open{gap:.72em}
+#ox .sticker-open[aria-expanded=true] svg{transform:rotate(45deg)}
+#ox .sticker-open svg{transition:transform .27s ease-out}
+#ox .sticker-run{width:44px;border:1px solid #ffffff50;border-radius:50%}
+#ox .sticker-run[data-running=true] .resume,#ox .sticker-run:not([data-running=true]) .pause{display:none}
+#ox .sticker-sheet{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:var(--rows) var(--gutter)}
+#ox .sticker-sheet[hidden]{display:none}
+#ox #sticker-more{margin-top:var(--rows)}
+#ox .sticker-sheet button{position:relative;align-self:start;width:100%;outline-offset:6px}
+#ox .sticker-sheet img{width:100%;height:auto;object-fit:contain;display:block;aspect-ratio:1}
+#ox .sticker-sheet span{display:none}
+html[lang=en] #ox .sticker-sheet span{display:block;text-align:center;margin-top:.72em;color:var(--secondary);font-size:clamp(12px,1.03vw,17px);line-height:1.26;text-wrap:balance}
+#ox .sticker-sheet button::after{position:absolute;content:"";height:3px;width:20%;left:40%;bottom:-11px;background:var(--action);transform:scaleX(0);transition:transform .23s ease-out}
+#ox .sticker-sheet [aria-pressed=true]::after{transform:scaleX(1)}
+#ox .sticker-status:empty{display:none}
+#ox .sticker-status:not(:empty){grid-column:1/-1;color:var(--secondary);font-size:.9em}
+@media(hover:hover){#ox .sticker-tools button:hover{color:var(--action)}}
+@media(max-width:960px){
+ #ox #stickers{--columns:3;--gutter:clamp(12px,4vw,44px)}
+ #ox .sticker-intro{grid-template-columns:1fr auto;align-items:center;row-gap:1em}
+ #ox .sticker-intro p{grid-row:2;grid-column:1/-1;max-width:40em}
+}
+@media(max-width:600px){
+ #ox #stickers{--gutter:3.4vw}
+ #ox .sticker-tools{gap:10px;font-size:14px}
+ #ox .sticker-run{width:40px;height:40px}
+ #ox .sticker-intro h3{font-size:clamp(19px,5.2vw,24px)}
+}
+@media(prefers-reduced-motion:reduce){
+ #ox .sticker-sheet button::after,#ox .sticker-tools button,#ox .sticker-open svg{transition:none}
+}

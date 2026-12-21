@@ -1,0 +1,28 @@
+body.with-opening:not(.page-home){padding-top:0}
+body.with-opening.at-opening #folio-nav:not(:focus-within),body.with-opening.at-opening #folio-foot.site-dock:not(:focus-within){opacity:0;visibility:hidden;pointer-events:none}
+.with-opening #folio-nav,.with-opening #folio-foot{transition:opacity .25s}
+.project-opening,#top .cinema:not(.theater),#top .cinema:not(.theater) .screen{
+ position:relative;display:block;width:100%;height:100svh;margin:0;padding:0;overflow:hidden;background:#101010;color:white
+}
+.project-opening video,#top .cinema:not(.theater) #film{display:block;width:100%;height:100%;max-height:none;object-fit:cover;object-position:center}
+.opening-tools{position:absolute;display:flex;align-items:center;justify-content:space-between;z-index:4;inset:0 0 auto;height:var(--nav-h);padding-inline:var(--edge,4vw);color:white;font:490 clamp(16px,1.17vw,21px)/1 GuanSans,sans-serif;pointer-events:none;background:linear-gradient(#0008,transparent)}
+.opening-tools a,.project-opening button,.project-opening .next-section{display:grid;place-items:center;color:inherit;background:none;border:0;cursor:pointer;min-width:44px;height:44px;pointer-events:auto;text-decoration:none;font:inherit}
+.opening-tools a{margin-right:-12px}
+.opening-tools svg,.project-opening svg{width:22px;height:22px}
+.opening-tools a:hover,.project-opening button:hover,.project-opening .next-section:hover{color:#ff3825}
+.project-opening .opening-word{display:grid;place-items:center;position:absolute;inset:0;background:linear-gradient(#0002,#0005,#0007);font:500 min(11vw,18vh)/1 GuanSans,sans-serif;letter-spacing:-.08em;pointer-events:none}
+.opening-word span::after{content:"";display:inline-block;width:.098em;height:.098em;background:#ff3424;margin-left:.07em}
+.project-opening button,.project-opening .next-section{position:absolute;bottom:max(2.5svh,18px)}
+.project-opening button{left:calc(var(--edge,4vw) - 12px)}
+.project-opening .next-section{right:calc(var(--edge,4vw) - 12px)}
+#top .theater .opening-tools{display:none}
+.with-opening #ox .case-title{scroll-margin-top:0}
+@media(prefers-reduced-motion:no-preference){
+ .project-opening,.with-opening #top .cinema:not(.theater){animation:open-film .7s cubic-bezier(.65,0,.12,1)}
+ .project-opening .opening-word span{animation:open-type .8s .18s cubic-bezier(.19,.8,.19,1) backwards}
+ @keyframes open-film{from{clip-path:inset(7% 5%)}to{clip-path:inset(0)}}
+ @keyframes open-type{from{opacity:0;translate:0 22px}}
+}
+@media(prefers-reduced-motion:reduce){.with-opening #folio-nav,.with-opening #folio-foot{transition:none}}
+
+@media(max-aspect-ratio:1/1){#top .cinema:not(.theater) #film{object-fit:contain;background:#101010}}

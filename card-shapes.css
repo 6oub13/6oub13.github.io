@@ -1,0 +1,69 @@
+/* A square at rest, a second step on hover. Clip the media, never its caption.
+   Zero length corners keep the polygon compatible throughout the transition. */
+:root{
+ --divide-card-u:clamp(12px,2.05vw,36px);
+ --divide-card-ease:cubic-bezier(.22,1,.36,1);
+}
+#ox.case-ip{overflow-x:clip}
+:is(.project-stills:not(.sheet-grid)>figure>button,
+    #ox .mark-pair>figure,#ox .material-study>figure,#motion-study>figure,
+    #ox .case-banner,.diptych>figure,.gallery>video.loop,.full-plate,
+    .case-pair .piece picture,.wall .tile .still,[data-cut]){
+ --cut-u:var(--divide-card-u);
+ --cut-tl:0px;--cut-tr:0px;--cut-bl:0px;--cut-br:var(--cut-u);
+ --cut-open:0;
+ --cut-a:calc(var(--cut-tl) * (1 + var(--cut-open)));
+ --cut-b:calc(var(--cut-tr) * (1 + var(--cut-open)));
+ --cut-c:calc(var(--cut-br) * (1 + var(--cut-open)));
+ --cut-d:calc(var(--cut-bl) * (1 + var(--cut-open)));
+ clip-path:polygon(
+   var(--cut-a) 0, calc(100% - var(--cut-b)) 0,
+   calc(100% - var(--cut-b)) var(--cut-tr), calc(100% - var(--cut-tr)) var(--cut-tr),
+   calc(100% - var(--cut-tr)) var(--cut-b), 100% var(--cut-b),
+   100% calc(100% - var(--cut-c)), calc(100% - var(--cut-br)) calc(100% - var(--cut-c)),
+   calc(100% - var(--cut-br)) calc(100% - var(--cut-br)), calc(100% - var(--cut-c)) calc(100% - var(--cut-br)),
+   calc(100% - var(--cut-c)) 100%, var(--cut-d) 100%,
+   var(--cut-d) calc(100% - var(--cut-bl)), var(--cut-bl) calc(100% - var(--cut-bl)),
+   var(--cut-bl) calc(100% - var(--cut-d)), 0 calc(100% - var(--cut-d)),
+   0 var(--cut-a), var(--cut-tl) var(--cut-a), var(--cut-tl) var(--cut-tl), var(--cut-a) var(--cut-tl)
+ );
+ @media(prefers-reduced-motion:no-preference){
+   transition:clip-path .34s var(--divide-card-ease),filter .38s ease,transform .22s var(--divide-card-ease);
+ }
+ &:focus-visible,&:has(:focus-visible){--cut-open:1}
+ @media(hover:hover) and (pointer:fine){
+   &:hover{--cut-open:1}
+ }
+ /* Face the text or the adjacent card. Keep both lower corners clear for overlays. */
+ &:is([data-cut="left"],#motion-study>figure,#renders>figure+figure>button,
+     #ox .process>figure:last-of-type>button,.case-pair .piece:nth-child(even) picture){
+   --cut-br:0px;--cut-bl:var(--cut-u)
+ }
+ &:is([data-cut="both"],#ox .process>figure:nth-of-type(2)>button){--cut-bl:var(--cut-u)}
+ &:is([data-cut="top-right"],.diptych>figure:first-of-type,#ox .mark-pair>figure:first-of-type,#ox .phone-pair){
+   --cut-br:0px;--cut-tr:var(--cut-u)
+ }
+ &:is([data-cut="top-left"],.diptych>figure+figure,#ox .mark-pair>figure+figure,
+    #ox .brand-gallery>figure+figure>button,#imprint .gallery>video){
+   --cut-br:0px;--cut-tl:var(--cut-u)
+ }
+ &[data-cut]{--cut-u:clamp(9px,1.38vw,24px)}
+ @media(max-width:800px){
+   /* On phones the finished model spans both studies above the wire/clay pair. */
+   &:is(#ox .process>figure:last-of-type>button){--cut-bl:var(--cut-u);--cut-br:var(--cut-u)}
+   &:is(#ox .process>figure:nth-of-type(2)>button){--cut-br:0px}
+   &:is(#ox.case-ip #motion-study>figure,#renders>figure+figure>button){--cut-bl:0px;--cut-br:var(--cut-u)}
+ }
+}
+:where(.project-stills,.series-plates)>figure:has(>button:focus-visible){
+ outline:2px solid var(--action,#ef3627);outline-offset:4px
+}
+.case-pair .piece:focus-visible picture,.wall .tile:focus-visible .still{--cut-open:1}
+@media(prefers-reduced-motion:no-preference){
+ .case-pair .piece :is(.caption,small),.wall .tile .tile-caption{transition:color .2s ease}
+ .case-pair .piece:active picture,.wall .tile:active .still{transform:scale(.987)}
+}
+@media(hover:hover) and (pointer:fine){
+ .case-pair .piece:hover .caption,.wall .tile:hover .tile-caption{color:var(--action,#d22d1d)}
+}
+

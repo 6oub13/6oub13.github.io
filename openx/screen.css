@@ -1,0 +1,107 @@
+html{scroll-behavior:smooth}
+body{margin:0}
+#ox{--pad:clamp(22px,4vw,102px);--gap:clamp(48px,6vw,145px);font:480 clamp(15px,1.16vw,22px)/1.58 GuanSans,'PingFang SC','Microsoft YaHei',sans-serif;font-variant-numeric:tabular-nums}
+#ox *{box-sizing:border-box}
+#ox :where(h1,h2,p,figure){margin:0}
+#ox :where(a,button){text-decoration:none;border:0;background:transparent;cursor:pointer;padding:0;font:inherit;color:inherit;touch-action:manipulation}
+#ox :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+#ox .ox-cover{isolation:isolate;position:relative;height:clamp(43vw,calc(100svh - clamp(68px,6vw,100px)),54vw);overflow:hidden;background:#dfe1e4;color:#111215;padding-inline:var(--pad);display:flex;align-items:center}
+#ox .ox-lead{display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 33%;z-index:-1}
+#ox .ox-heading{display:flex;flex-direction:column;gap:clamp(20px,2.8vw,80px)}
+#ox h1{font-size:9.9vw;letter-spacing:-.067em;line-height:.95;font-weight:560;margin-left:-.045em}
+#ox .ox-subtitle{display:flex;gap:clamp(15px,2.1vw,60px);font-weight:540}
+#ox a{display:inline-flex;align-items:center;min-height:44px}
+#ox a:hover{text-decoration:underline;text-underline-offset:.25em}
+#ox .chapter{margin:var(--gap) var(--pad);scroll-margin-top:clamp(14px,2vw,54px)}
+#ox .chapter header{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:clamp(18px,1.9vw,46px);color:var(--secondary)}
+#ox h2{letter-spacing:-.055em;font-size:clamp(30px,3.52vw,84px);font-weight:530;line-height:1.12;color:var(--text)}
+#ox #renders h2{font-size:clamp(23px,2.6vw,60px);letter-spacing:-.03em}
+#ox .player video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#0a0a0a;cursor:pointer}
+#ox .player video:focus-visible{outline-offset:-4px}
+#ox .player{overflow:hidden;border-radius:var(--radius);background:#090909}
+#ox .player[hidden]{display:none}
+#ox .player.full{position:fixed;inset:0;z-index:1000;background:#090909;border-radius:0;isolation:isolate}
+#ox .player.full video{width:100%;height:100%;max-height:none;object-fit:contain}
+#ox .viewing::after{content:"";display:block;height:var(--film-height)}
+html:has(.player.full){overflow:hidden}
+#ox .project-stills button{cursor:zoom-in}
+@media(max-width:680px){
+ #ox{--pad:4vw}
+}
+@media(max-width:680px) and (orientation:portrait){
+ #ox .ox-cover{height:clamp(126vw,78svh,152vw);align-items:flex-start;padding-top:11vw;background:#dedfe2;padding-inline:clamp(22px,5vw,40px)}
+ #ox .ox-lead{width:150%;height:auto;left:auto;right:-5%;top:auto;bottom:-4%;mask-image:linear-gradient(transparent,black 13%)}
+ #ox h1{font-size:19vw;line-height:.95}
+ #ox .ox-heading{gap:4vw}
+ #ox .ox-subtitle{font-size:clamp(13px,3.5vw,17px);gap:clamp(12px,4vw,32px)}
+}
+@media(max-width:680px){
+ #ox .player.portrait:not(.full) video{aspect-ratio:9/16;max-height:80svh}
+}
+@media(min-width:681px) and (max-width:960px),(max-width:680px) and (orientation:landscape){
+ #ox .ox-subtitle{font-size:clamp(12px,1.58vw,15px);gap:1.4vw}
+ #ox .ox-heading{gap:1vw}
+}
+@media(max-width:680px) and (orientation:landscape){
+ #ox .ox-cover{height:clamp(38vw,calc(100svh - 68px),54vw)}
+ #ox .ox-lead{object-position:40% 40%}
+ #ox .ox-subtitle{flex-wrap:wrap;gap:0 2.4vw;max-width:33vw}
+ #ox .ox-subtitle a{min-height:30px}
+ #ox h1{font-size:8.3vw}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* The brand chapter follows the studio loop. Drawings retain their source colours. */
+#ox .ox-intro,#ox .ox-color,#ox .ox-archive{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,6fr);gap:5vw;align-items:start}
+#ox .ox-intro{margin-bottom:calc(var(--gap)*.65)}
+#ox .ox-intro span{display:block;color:var(--secondary);margin-top:.85em}
+#ox p{max-width:37em;line-height:1.8;font-weight:430;text-wrap:pretty}
+#ox p+p{margin-top:.9em}
+#ox .ox-sign{position:relative;display:grid;place-items:center;aspect-ratio:2.23;background:#fff;color:#0b0b0b;overflow:hidden}
+#ox .ox-sign[data-surface=dark]{color:white;background:#0b0b0b}
+#ox .ox-sign[data-surface=orange]{color:#0b0b0b;background:#ff8200}
+#ox .ox-art{position:absolute;width:54%;height:59%;object-fit:contain;display:block}
+#ox .ox-picks,#ox .ox-grounds{display:flex;align-items:center;gap:clamp(18px,2.1vw,40px)}
+#ox .ox-sign .ox-picks,#ox .ox-grounds{position:absolute;left:3%;top:4%;z-index:1}
+#ox .ox-grounds{left:auto;right:2.6%;gap:2px}
+#ox .ox-grounds button{display:grid;width:44px;height:44px;place-items:center}
+#ox .ox-grounds button:before{content:'';height:21px;width:21px;border:1px solid currentColor;background:white}
+#ox button[data-surface=dark]:before{background:#0b0b0b}
+#ox button[data-surface=orange]:before{background:#ff8200}
+#ox .ox-grounds button[aria-pressed=true]:before{outline:1px solid currentColor;outline-offset:4px}
+#ox .ox-picks button{height:44px;position:relative;white-space:nowrap;letter-spacing:-.02em}
+#ox .ox-picks button:after{content:'';position:absolute;inset:auto 0 0;height:2px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+#ox .ox-picks button:is([aria-pressed=true],:hover):after{transform:scaleX(1)}
+#ox .ox-color{grid-template-columns:minmax(0,6fr) minmax(0,4fr);margin-top:var(--gap);align-items:center}
+#ox h3{font-weight:520;font-size:clamp(22px,1.95vw,46px);letter-spacing:-.04em;line-height:1.35;margin:0 0 .66em}
+#ox .ox-swatches{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:2fr 1fr;aspect-ratio:1.95;color:#0b0b0b;
+ /* Paint the three fields in a single rounded box. Fractional grid tracks can leave a seam. */
+ background:linear-gradient(to bottom,#ff8200 66.666667%,transparent 66.666667%),
+            linear-gradient(to right,#0b0b0b 50%,#fff 50%)}
+#ox .ox-swatches span{display:flex;align-items:flex-end;padding:clamp(14px,1.7vw,40px);justify-content:space-between}
+#ox .ox-swatches b{font-weight:500}
+#ox .ox-swatches span:first-child{grid-column:1/-1}
+#ox .ox-swatches span:nth-child(2){color:white}
+#ox .ox-film-note{max-width:41em;margin:0 0 2em;color:var(--secondary)}
+#ox .ox-archive{margin-top:calc(var(--gap)*1.6)}
+#ox .ox-archive .ox-picks{margin:1.7em 0 2.2em}
+#ox .ox-archive video{display:block;width:100%;height:auto;aspect-ratio:16/9}
+#ox .ox-archive figcaption{display:flex;justify-content:space-between;align-items:center;color:var(--secondary);padding-top:.48em}
+#ox .ox-archive button.ox-replay{min-height:44px;color:var(--text)}
+#ox .ox-archive button.ox-replay:hover{text-decoration:underline;text-underline-offset:.25em}
+@media(max-width:900px){
+ #ox .ox-intro,#ox .ox-color,#ox .ox-archive{grid-template-columns:1fr;gap:28px}
+ #ox .ox-archive .ox-picks{margin:1em 0 1.6em}
+ #ox .ox-archive p{min-height:7.2em}
+ #ox .ox-sign{aspect-ratio:1.55}
+ #ox .ox-art{width:70%}
+}
+@media(max-width:590px){
+ #ox .ox-sign{aspect-ratio:1}
+ #ox .ox-art{width:81%;height:54%}
+ #ox .ox-sign .ox-picks{left:6%;top:2%;gap:clamp(18px,5vw,32px)}
+ #ox .ox-grounds{top:auto;bottom:2%;left:3%;right:auto}
+ #ox .ox-picks button{font-size:14px}
+ #ox .ox-film-note{margin-bottom:1.4em}
+ #ox .ox-archive p{min-height:10.8em}
+ #ox .ox-swatches{aspect-ratio:1.6;font-size:14px}
+}

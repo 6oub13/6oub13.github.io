@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" fill="#111110">
+<defs><g id="iris"><path d="M200 200C200 200 517.157288 200 517.157288 200C579.195639 200 639.708267 219.233167 690.362368 255.051026C741.01647 290.868884 779.32055 341.509682 800 400C800 400 200 400 200 400Z" transform="rotate(0 500 500) translate(-200 -200)"/><path d="M200 200C200 200 517.157288 200 517.157288 200C579.195639 200 639.708267 219.233167 690.362368 255.051026C741.01647 290.868884 779.32055 341.509682 800 400C800 400 200 400 200 400Z" transform="rotate(90 500 500) translate(-200 -200)"/><path d="M200 200C200 200 517.157288 200 517.157288 200C579.195639 200 639.708267 219.233167 690.362368 255.051026C741.01647 290.868884 779.32055 341.509682 800 400C800 400 200 400 200 400Z" transform="rotate(180 500 500) translate(-200 -200)"/><path d="M200 200C200 200 517.157288 200 517.157288 200C579.195639 200 639.708267 219.233167 690.362368 255.051026C741.01647 290.868884 779.32055 341.509682 800 400C800 400 200 400 200 400Z" transform="rotate(270 500 500) translate(-200 -200)"/></g></defs>
+<g transform="translate(212 394) scale(.776)">
+ <g fill="#ff3424">
+  <use href="#iris" transform="rotate(-38.38 500 500)" opacity="0.0032"/>
+  <use href="#iris" transform="rotate(-37.37 500 500)" opacity="0.0038"/>
+  <use href="#iris" transform="rotate(-36.36 500 500)" opacity="0.0047"/>
+  <use href="#iris" transform="rotate(-35.35 500 500)" opacity="0.0060"/>
+  <use href="#iris" transform="rotate(-34.34 500 500)" opacity="0.0075"/>
+  <use href="#iris" transform="rotate(-33.33 500 500)" opacity="0.0094"/>
+  <use href="#iris" transform="rotate(-32.32 500 500)" opacity="0.0116"/>
+  <use href="#iris" transform="rotate(-31.31 500 500)" opacity="0.0141"/>
+  <use href="#iris" transform="rotate(-30.30 500 500)" opacity="0.0169"/>
+  <use href="#iris" transform="rotate(-29.29 500 500)" opacity="0.0199"/>
+  <use href="#iris" transform="rotate(-28.28 500 500)" opacity="0.0233"/>
+  <use href="#iris" transform="rotate(-27.27 500 500)" opacity="0.0270"/>
+  <use href="#iris" transform="rotate(-26.26 500 500)" opacity="0.0309"/>
+  <use href="#iris" transform="rotate(-25.25 500 500)" opacity="0.0351"/>
+  <use href="#iris" transform="rotate(-24.24 500 500)" opacity="0.0396"/>
+  <use href="#iris" transform="rotate(-23.23 500 500)" opacity="0.0444"/>
+  <use href="#iris" transform="rotate(-22.22 500 500)" opacity="0.0495"/>
+  <use href="#iris" transform="rotate(-21.21 500 500)" opacity="0.0548"/>
+  <use href="#iris" transform="rotate(-20.20 500 500)" opacity="0.0604"/>
+  <use href="#iris" transform="rotate(-19.19 500 500)" opacity="0.0663"/>
+  <use href="#iris" transform="rotate(-18.18 500 500)" opacity="0.0724"/>
+  <use href="#iris" transform="rotate(-17.17 500 500)" opacity="0.0788"/>
+  <use href="#iris" transform="rotate(-16.16 500 500)" opacity="0.0855"/>
+  <use href="#iris" transform="rotate(-15.15 500 500)" opacity="0.0924"/>
+  <use href="#iris" transform="rotate(-14.14 500 500)" opacity="0.0997"/>
+  <use href="#iris" transform="rotate(-13.13 500 500)" opacity="0.1071"/>
+  <use href="#iris" transform="rotate(-12.12 500 500)" opacity="0.1149"/>
+  <use href="#iris" transform="rotate(-11.11 500 500)" opacity="0.1229"/>
+  <use href="#iris" transform="rotate(-10.10 500 500)" opacity="0.1311"/>
+  <use href="#iris" transform="rotate(-9.09 500 500)" opacity="0.1397"/>
+  <use href="#iris" transform="rotate(-8.08 500 500)" opacity="0.1485"/>
+  <use href="#iris" transform="rotate(-7.07 500 500)" opacity="0.1575"/>
+  <use href="#iris" transform="rotate(-6.06 500 500)" opacity="0.1668"/>
+  <use href="#iris" transform="rotate(-5.05 500 500)" opacity="0.1764"/>
+  <use href="#iris" transform="rotate(-4.04 500 500)" opacity="0.1862"/>
+  <use href="#iris" transform="rotate(-3.03 500 500)" opacity="0.1963"/>
+  <use href="#iris" transform="rotate(-2.02 500 500)" opacity="0.2066"/>
+  <use href="#iris" transform="rotate(-1.01 500 500)" opacity="0.2172"/>
+ </g>
+ <use href="#iris"/>
+ <path fill="#ff3424" d="M400 400h200v200H400z"/>
+</g>
+</svg>

@@ -1,0 +1,61 @@
+/* Site chrome: pigment, square state markers and a direction glyph with a square terminal. */
+a,button,a *,button *{text-decoration:none!important}
+#folio-nav nav a::after{display:none!important}
+.services a::before{display:none!important}
+:where(a,button){--link-accent:var(--action,#ff3424)}
+
+
+/* Text links retain their footprint; a square replaces the old underline. */
+:is(.case-index,.view-switch) :is(a,button)[aria-current],
+:is(.case-index,.drawing-buttons,.view-switch) :is(a,button)[aria-pressed=true]{color:var(--action,#ff3424)!important}
+#ox .case-index a[aria-current]{background:linear-gradient(var(--action,#ff3424),var(--action,#ff3424)) left center/5px 5px no-repeat;padding-left:13px}
+
+#folio-nav nav a[aria-current]::before{content:"";display:inline-block;width:5px;height:5px;margin-right:0;background:var(--action,#ff3424);vertical-align:middle}
+:where(a,button,[tabindex]):focus-visible{outline:2px solid var(--action,#ff3424)!important;outline-offset:5px!important}
+.wall .tile:focus-visible{outline:2px solid var(--action,#ff3424)!important;outline-offset:5px!important}
+/* Source text stays intact for language.js and screen readers. */
+.link-copy-source{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+.link-copy-view{font:inherit!important;color:inherit!important;margin:0!important;letter-spacing:inherit!important;display:inline!important}
+/* 3-unit stem and terminal, both on the same 45° axis. The gap is 1.5 units. */
+.link-direction,.services a::after{display:inline-block!important;flex:none;width:.84em!important;height:.84em!important;min-width:.84em;vertical-align:-.02em;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 2H22V16H19V7.12132L7.30330 18.81802L5.18198 16.69670L16.87868 5H8Z'/%3E%3Crect x='-1.5' y='-1.5' width='3' height='3' transform='translate(4.12132 19.87868) rotate(45)'/%3E%3C/svg%3E") center/contain no-repeat;transition:transform .2s ease,color .2s ease}
+.link-direction{margin-left:.45em!important;font-size:1em!important}
+.services a::after{content:""!important}
+a:is(:hover,:focus-visible) .link-direction,.services a:is(:hover,:focus-visible)::after{transform:translate(2px,-2px)}
+@media(prefers-reduced-motion:reduce){.link-direction,.services a::after,a,button{transition:none!important}}
+/* Colour feedback is limited to reading links, not themed controls or cards. */
+#ox :is(.case-end,.case-index,.ox-subtitle,.overview dd,.film-index) a:is(:hover,:focus-visible),
+.bio-copy a:is(:hover,:focus-visible),.bio a:is(:hover,:focus-visible),
+#folio-foot a:is(:hover,:focus-visible),.story-info dd a:is(:hover,:focus-visible){color:var(--action,#ff3424)}
+
+
+#folio-nav nav a:is(:hover,:focus-visible),#ox a.visit-openx:is(:hover,:focus-visible),
+.links a:is(:hover,:focus-visible),.fontfiles a:is(:hover,:focus-visible){color:var(--action,#ff3424)}
+/* Both interactive identity studies use a fixed square; the label never shifts. */
+#ox .ox-picks button::after,.alphabet-modes button[aria-pressed]::after,.setting [aria-pressed]::after,.gesture .legend::after{content:none!important}
+:is(.steps,.versions,.ox-picks,.drawing-buttons,.alphabet-modes,.setting) button[aria-pressed]{position:relative}
+:is(.steps,.versions,.ox-picks,.drawing-buttons,.alphabet-modes,.setting) button[aria-pressed]::before{
+ content:"";position:absolute;inset:auto auto 50% -.65em;width:.34em;height:.34em;
+ transform:translateY(50%);background:currentColor;opacity:0;transition:opacity .18s ease
+}
+:is(.steps,.versions,.ox-picks,.drawing-buttons,.alphabet-modes,.setting) button[aria-pressed=true]::before{opacity:1}
+@media(hover:hover){
+ :is(.steps,.versions,.ox-picks,.drawing-buttons,.alphabet-modes,.setting) button[aria-pressed=false]:hover::before{opacity:.45}
+}
+:is(.steps,.versions,.ox-picks,.drawing-buttons) button[aria-pressed=true]::before{background:var(--red,#ff3424)}
+:is(#specimen[data-color=red],.ox-sign[data-surface=orange]) :is(.versions,.ox-picks) button[aria-pressed=true]::before{background:currentColor}
+#specimen[data-color=red] :focus-visible,.ox-sign[data-surface=orange] :focus-visible{outline-color:currentColor!important}
+@media(max-width:760px){
+ #specimen .versions button[aria-pressed]::before{inset:auto auto 1px 50%;transform:translateX(-50%);width:5px;height:5px}
+}
+
+#folio-nav nav a{transition:color .18s}
+#folio-nav nav a[aria-current]::before{margin-right:0}
+#ox .case-index a[aria-current]{background-size:5px 5px}
+@media(max-width:600px){
+ html[lang=en] #ox .case-index{column-gap:7px;font-size:clamp(11.5px,3.42vw,17px);letter-spacing:-.01em}
+ html[lang=en] #ox .case-index a[aria-current]{padding-left:10px}
+}
+@media(prefers-reduced-motion:reduce){
+ .link-direction,.services a::after{transform:none!important}
+}
+:is(#ox,#top) .film-controls :focus-visible,#ox .film-chapters :focus-visible{outline-color:white!important;outline-offset:-4px!important}

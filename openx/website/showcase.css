@@ -1,0 +1,79 @@
+/* The first spread is one responsive website. The two windows hold their
+   positions as the visitor moves playback controls between devices. */
+#ox.case-website{--case-head:clamp(44px,min(5vw,7.6svh),90px);--head-space:clamp(20px,3.5svh,58px)}
+#ox.case-website .case-title{margin-block:var(--head-space) calc(var(--head-space) * .55)}
+#ox.case-website .case-title h1{font-size:var(--case-head)}
+#ox #interactions{scroll-margin-top:0}
+#ox #interactions header{display:grid;grid-template-columns:1fr auto auto;gap:clamp(24px,3.2vw,64px);margin-bottom:clamp(10px,1.3svh,22px)}
+#ox #renders #interactions-title{font-size:clamp(15px,1.09vw,20px);font-weight:475;letter-spacing:0;color:var(--secondary)}
+html #ox #interactions [role=tablist]{display:flex;align-items:center;gap:clamp(22px,2.55vw,46px);width:auto;padding:0;background:none}
+#ox #interactions [role=tablist]::before{display:none}
+#ox #interactions [role=tab]{min-height:44px;position:relative;color:var(--secondary);letter-spacing:0}
+#ox #interactions [role=tab]:is(:hover,[aria-selected=true]){color:var(--text)}
+#ox #interactions [role=tab][aria-selected=true]::before{content:"";position:absolute;right:calc(100% + .56em);top:calc(50% - 2.5px);width:5px;height:5px;background:#ff3424}
+#ox .device-switch{display:flex;margin-inline:-8px}
+#ox .device-switch button{display:grid;place-items:center;width:40px;height:44px;color:#8b8b88}
+#ox .device-switch button:is(:hover,[aria-pressed=true]){color:var(--text)}
+#ox .device-switch svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6}
+#ox .web-set[hidden]{display:none}
+#ox .web-set{--available:calc(100svh - var(--nav-h) - var(--dock-h) - var(--case-head) * 1.04 - var(--head-space) * 1.55 - 64px - 1.3svh)}
+#ox .web-set>p{color:var(--secondary);font-size:clamp(14px,1.01vw,18px);line-height:1.6;letter-spacing:.008em;margin:1.1em 0 0}
+#ox .screen-pair{
+ --frame-height:clamp(312px,var(--available),850px);
+ display:grid;grid-template-columns:minmax(0,7502fr) minmax(0,1950fr);gap:2.7%;
+ align-items:center;align-content:center;justify-content:center;
+ height:auto;
+ padding-block:min(2.25vw,calc(var(--frame-height) * .049));
+ min-height:0;margin:0;position:relative;
+ padding-inline:max(5.7%,calc(50% - var(--frame-height) * 1.02));
+ background:radial-gradient(ellipse 74% 105% at 75% 0%,#f2f1ed 0%,#cfd0cf 40%,transparent 89%),linear-gradient(135deg,#b4b7bb,#8f9092 54%,#bcbdbf);
+ border-radius:var(--radius);
+}
+#ox .screen-pair:not(.viewing){overflow:hidden}
+#ox .screen-pair.viewing::after{content:none}
+#ox .screen-pair .player:not(.full),#ox .screen-pair .other-device{
+ --r:clamp(5px,.6vw,12px);border-radius:var(--r);position:relative;display:block;min-width:0;width:100%;
+ background:#0c0c0c;box-shadow:0 0 0 1px #fff5,0 0 0 2px #050505cf,0 4px 8px #0002,0 20px 42px -12px #0e101677;
+}
+#ox .screen-pair .other-device{overflow:hidden}
+#ox .screen-pair img,#ox .screen-pair .player:not(.full) video{border-radius:var(--r);display:block;width:100%;height:100%;aspect-ratio:auto;max-height:none;object-fit:contain}
+#ox [data-device=desktop] .screen-pair .player:not(.full),#ox [data-device=mobile] .screen-pair .other-device{grid-column:1;grid-row:1;aspect-ratio:16/9}
+#ox [data-device=mobile] .screen-pair .player:not(.full),#ox [data-device=desktop] .screen-pair .other-device{--r:clamp(11px,1.35vw,26px);grid-column:2;grid-row:1;aspect-ratio:390/844}
+#ox .other-device::after{content:"";position:absolute;inset:0;margin:auto;width:44px;height:44px;border-radius:50%;background:#0c0c0cbb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 8H20L15 3M21 16H4L9 21' stroke='white' stroke-width='2' stroke-linecap='square' fill='none'/%3E%3C/svg%3E") center/18px no-repeat;box-shadow:0 0 0 1px #fff6;opacity:0;transition:opacity .2s}
+#ox .other-device:is(:hover,:focus-visible)::after{opacity:1}
+#ox .screen-pair .demo.portrait:not(.full) .film-controls{padding:25px 3px 2px;gap:0}
+#ox .screen-pair .demo.portrait:not(.full) .film-controls .elapsed{display:none}
+#ox .screen-pair .demo.portrait:not(.full) .film-controls input{margin-inline:2px}
+#ox .screen-pair .demo.portrait:not(.full) .film-controls button{width:32px;min-width:32px}
+#ox .screen-pair .demo.portrait:not(.full) .film-controls svg{width:17px}
+#ox .screen-pair .demo:not(.full) video{animation:none}
+#ox .web-set:not([hidden]) .screen-pair:not(.viewing)>*{animation:unveil .36s ease-out}
+@keyframes unveil{from{opacity:.45;translate:0 4px}to{opacity:1;translate:none}}
+@media(max-width:760px){
+ #ox.case-website .case-title{margin-block:clamp(18px,3.2svh,32px) 8px;display:block}
+ #ox.case-website .case-title h1{font-size:clamp(38px,11.2vw,64px)}
+ #ox.case-website .case-index{margin-top:8px}
+ #ox #interactions header{grid-template-columns:1fr auto;gap:5px;margin-bottom:8px}
+ #ox #renders #interactions-title{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ html #ox #interactions [role=tablist]{gap:clamp(14px,4.9vw,32px);font-size:clamp(12px,3.36vw,15px);padding-left:9px}
+ #ox .device-switch button{width:34px}
+ #ox .device-switch svg{width:18px}
+ #ox .screen-pair{display:flex;align-items:center;justify-content:center;height:auto;padding:clamp(17px,4.7vw,28px) 0}
+ #ox .screen-pair .other-device{display:none}
+ #ox [data-device=mobile] .screen-pair .demo:not(.full){width:min(82%,clamp(151px,calc((100svh - 358px)*.46208),320px));--r:16px}
+ #ox [data-device=desktop] .screen-pair .demo:not(.full){width:94%}
+ #ox [data-device=desktop] .screen-pair.viewing::after{content:"";display:block;width:94%;height:var(--film-height)}
+ #ox [data-device=mobile] .screen-pair.viewing::after{content:"";display:block;height:var(--film-height)}
+ #ox .web-set>p{font-size:13px}
+}
+@media(min-width:961px){
+ #ox #product-films .film-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.8fr);gap:clamp(36px,5.2vw,92px);align-items:center}
+ #ox #product-films .film-description{display:flex;flex-direction:column;gap:1.1em;margin:0;font-size:clamp(14px,1.01vw,17px);line-height:1.65}
+ #ox #product-films .film-description>span{font-size:.88em;font-variant-numeric:tabular-nums}
+ #ox #product-films .film-panel h3{font-size:clamp(25px,2.2vw,43px);margin-bottom:.2em}
+ #ox #product-films .film-panel .player:not(.full){min-width:0;width:100%}
+}
+@media(prefers-reduced-motion:reduce){#ox .web-set:not([hidden]) .screen-pair:not(.viewing)>*{animation:none}}
+
+#ox .screen-pair .other-device video{display:block;object-fit:contain;width:100%;height:100%;border-radius:var(--r);pointer-events:none}
+#ox .screen-pair .other-device [hidden]{display:none}

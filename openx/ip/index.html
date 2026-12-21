@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0a">
+<title>OpenX ONE — IP 设计 — 99</title>
+<meta name="description" content="OpenX ONE 机器人 IP，涵盖角色造型、表情设计、34 款动态聊天表情与网页互动。">
+<script src="../../theme.js"></script>
+<link rel="icon" href="../../divide/assets/sign.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="../../theme.css">
+<link rel="stylesheet" href="../../stills.css">
+<link rel="stylesheet" href="../screen.css">
+<script defer src="../../folio.js?v=passage"></script>
+<script defer src="../../stills.js"></script>
+<script defer src="../openx.js"></script>
+<script defer src="../../return.js?v=passage"></script>
+<link rel="stylesheet" href="../../reading.css">
+<link rel="stylesheet" href="../play/bot.css">
+<link rel="stylesheet" href="../identity.css">
+<script type="module" src="../play/bot.js"></script>
+<script defer src="../../contact.js"></script>
+<link rel="stylesheet" href="../../card-shapes.css">
+<link rel="stylesheet" href="../../link-states.css">
+<script defer src="../../link-states.js"></script>
+<link rel="stylesheet" href="../../folio.css?v=grid04">
+<link rel="stylesheet" href="../play/studies.css">
+<script type="module" src="../play/expressions.js"></script>
+<link rel="stylesheet" href="stickers.css?v=2">
+<script defer src="stickers.js?v=2"></script>
+<link rel="stylesheet" href="../../passage.css">
+<script defer src="../../passage.js"></script>
+</head>
+<body>
+<header id="folio-nav" data-current="ip" data-depth="2"></header>
+<main id="ox" class="case-ip">
+<header class="case-title"><h1 id="ox-title" lang="en">OpenX ONE</h1><nav class="case-index" aria-label="OpenX ONE 案例"><a href="../">品牌设计</a><a href="../website/">网站设计</a><a aria-current="page" href="../ip/">IP 设计</a></nav></header>
+<section class="chapter" id="character" aria-labelledby="ox-title">
+<div class="project-stills process">
+<video id="study-film" data-src="../visual/character-turns.mp4" playsinline muted loop preload="none" aria-hidden="true"></video>
+<figure><button type="button" aria-haspopup="dialog" aria-label="放大 布线"><img loading="lazy" src="../visual/character-cage.webp" alt="OpenX 机器人拓扑布线"></button><figcaption>布线</figcaption></figure>
+<figure><button type="button" aria-haspopup="dialog" aria-label="放大 白模"><img loading="lazy" src="../visual/character-clay.webp" alt="OpenX 机器人白模"></button><figcaption>白模</figcaption></figure>
+<figure><button type="button" aria-haspopup="dialog" aria-label="放大 渲染"><img loading="lazy" src="../visual/character-shell.webp" alt="OpenX 机器人最终材质渲染"></button><figcaption>渲染</figcaption></figure>
+</div>
+<button type="button" class="study-toggle">播放</button>
+<div class="overview"><div><h2>项目概述</h2><p>机器人的圆形机身和天线顶端，来自 OpenX ONE 标志里的圆点。黑色面罩上只留一双白色眼睛，即使缩到网页角落，表情依然看得清。</p><p>在 Prop-X 宣传画面里，机器人和奖杯一同出场。落到官网页尾后，它的眼睛会跟着光标移动，给划到底部的访客留一个轻巧的互动。</p></div><div><h2>项目信息</h2><dl><dt>视觉设计总监</dt><dd><a href="../../about/">99</a></dd><dt>品牌</dt><dd>OpenX ONE</dd><dt>设计范围</dt><dd>角色创作、三维造型、动态表情包与网页互动</dd></dl></div></div>
+<section id="expressions" aria-labelledby="eyes-title">
+  <div class="face-study">
+    <div class="face-portrait" aria-hidden="true">
+      <img width="2048" height="2048" loading="lazy" alt="" src="../visual/visor.webp">
+      <svg viewBox="0 0 2048 2048"><g transform="translate(1024 998) scale(2.045) translate(-240 -144.51)"><path/><path/></g></svg>
+    </div>
+    <div class="face-controls">
+      <div class="face-heading">
+        <h2 id="eyes-title">表情设计</h2>
+        <button type="button" class="face-run" aria-label="播放表情动画">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path class="resume" d="M6 3.5v17L21 12z"/><path class="pause" d="M5.5 4h4.6v16H5.5zM14 4h4.6v16H14z"/></svg>
+        </button>
+      </div>
+      <p>两只眼睛的弧度、开合与高低差，构成了角色的十二种表情。任选一种，观察眼形怎样过渡。</p>
+      <div class="face-options" role="group" aria-label="选择表情">
+        <button type="button" data-look="Neutral" aria-pressed="true"><svg aria-hidden="true" viewBox="40 55 400 170"><path/><path/></svg>常态</button>
+        <button type="button" data-look="Happy" aria-pressed="false"><svg aria-hidden="true" viewBox="40 55 400 170"><path/><path/></svg>开心</button>
+        <button type="button" data-look="Laugh" aria-pressed="false"><svg aria-hidden="true" viewBox="40 55 400 170"><path/><path/></svg>大笑</button>
+        <button type="button" data-look="WinkLeft" aria-pressed="false"><svg aria-hidden="true" viewBox="40 55 400 170"><path/><path/></svg>眨眼</button>
+        <button type="button" data-look="Surprise" aria-pressed="false"><svg aria-hidden="true" viewBox="40 55 400 170"><path/><path/></svg>惊讶</button>
+        <button type="button" data-look="Curious" aria-pressed="false"><svg aria-hidden="true" viewBox="40 55 400 170"><path/><path/></svg>好奇</button>
+        <button type="button" data-look="Focused" aria-pressed="false"><svg aria-hidden="true" viewBox="40 55 400 170"><path/><path/></svg>专注</button>
+        <button type="button" data-look="Playful" aria-pressed="false"><svg aria-hidden="true" viewBox="40 55 400 170"><path/><path/></svg>俏皮</button>
+        <button type="button" data-look="Angry" aria-pressed="false"><svg aria-hidden="true" viewBox="40 55 400 170"><path/><path/></svg>生气</button>
+        <button type="button" data-look="Worried" aria-pressed="false"><svg aria-hidden="true" viewBox="40 55 400 170"><path/><path/></svg>担心</button>
+        <button type="button" data-look="Sad" aria-pressed="false"><svg aria-hidden="true" viewBox="40 55 400 170"><path/><path/></svg>低落</button>
+        <button type="button" data-look="Sleepy" aria-pressed="false"><svg aria-hidden="true" viewBox="40 55 400 170"><path/><path/></svg>困倦</button>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="stickers" aria-labelledby="stickers-title">
+  <div class="sticker-intro">
+    <h3 id="stickers-title">聊天表情</h3>
+    <p>“我就看看”里，机器人眯着眼，手却伸向了买入键。到了“撑住啊”，头顶那块写着 −30% 的牌子把它压扁了，它又一点点顶了回去。</p>
+    <div class="sticker-tools">
+      <button type="button" class="sticker-open" aria-expanded="false" aria-controls="sticker-more"><span>查看全部 34 款</span><svg viewBox="0 0 20 20" width="17" height="17" stroke="currentColor" stroke-width="1.6" fill="none" aria-hidden="true"><path d="M2 10h16M10 2v16"/></svg></button>
+      <button type="button" class="sticker-run" aria-label="停止播放贴图"><svg viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true"><path class="resume" d="M5 3v14l12-7z"/><path class="pause" d="M4.5 3h3.8v14H4.5ZM11.7 3h3.8v14h-3.8Z"/></svg></button>
+    </div>
+  </div>
+  <div class="sticker-sheet">
+    <button type="button" aria-pressed="false" data-sticker="openx-peek" aria-label="我就看看"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-peek.webp"><span lang="en" aria-hidden="true">Just looking</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-double" aria-label="多空双杀"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-double.webp"><span lang="en" aria-hidden="true">Hit from both sides</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-support" aria-label="撑住啊"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-support.webp"><span lang="en" aria-hidden="true">Hang in there</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-melon" aria-label="前排吃瓜"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-melon.webp"><span lang="en" aria-hidden="true">Here for the show</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-laugh" aria-label="哈哈哈哈"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-laugh.webp"><span lang="en" aria-hidden="true">Laughing out loud</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-hug" aria-label="抱一下"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-hug.webp"><span lang="en" aria-hidden="true">A hug for you</span></button>
+  </div>
+  <div id="sticker-more" class="sticker-sheet" hidden>
+    <button type="button" aria-pressed="false" data-sticker="openx-lick" aria-label="我就舔一口"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-lick.webp"><span lang="en" aria-hidden="true">Just a taste</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-full" aria-label="滿倉幹他"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-full.webp"><span lang="en" aria-hidden="true">All in</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-halfway" aria-label="抄在半山腰"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-halfway.webp"><span lang="en" aria-hidden="true">Bought the dip too soon</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-wick" aria-label="靠北又插針"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-wick.webp"><span lang="en" aria-hidden="true">Another price spike?!</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-run" aria-label="回本就跑"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-run.webp"><span lang="en" aria-hidden="true">Back in the green and out</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-fly" aria-label="一卖就飞"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-fly.webp"><span lang="en" aria-hidden="true">It took off the moment I sold</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-fee" aria-label="赚了个寂寞"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-fee.webp"><span lang="en" aria-hidden="true">There go my profits</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-beer" aria-label="你个扎皮"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-beer.webp"><span lang="en" aria-hidden="true">You little mug!</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-rush" aria-label="衝三小"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-rush.webp"><span lang="en" aria-hidden="true">What’s the rush?!</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-card" aria-label="我要验牌"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-card.webp"><span lang="en" aria-hidden="true">Show me the cards</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-again" aria-label="我再問一次"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-again.webp"><span lang="en" aria-hidden="true">Let me ask again</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-six" aria-label="数字 67"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-six.webp"><span lang="en" aria-hidden="true">Six seven</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-coffee" aria-label="早啊"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-coffee.webp"><span lang="en" aria-hidden="true">Morning!</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-stamp" aria-label="收到"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-stamp.webp"><span lang="en" aria-hidden="true">Got it</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-bed" aria-label="先睡了"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-bed.webp"><span lang="en" aria-hidden="true">Off to bed</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-blind" aria-label="我不看了"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-blind.webp"><span lang="en" aria-hidden="true">I can’t watch</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-long" aria-label="改做长线"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-long.webp"><span lang="en" aria-hidden="true">Holding for the long haul</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-listen" aria-label="细说"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-listen.webp"><span lang="en" aria-hidden="true">Tell me more</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-snap" aria-label="已截图"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-snap.webp"><span lang="en" aria-hidden="true">Screenshot saved</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-fish" aria-label="摸一下"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-fish.webp"><span lang="en" aria-hidden="true">Taking a break</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-loading" aria-label="马上就好"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-loading.webp"><span lang="en" aria-hidden="true">Almost there</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-clock" aria-label="到点下班"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-clock.webp"><span lang="en" aria-hidden="true">Clocking out</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-cheer" aria-label="给你打气"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-cheer.webp"><span lang="en" aria-hidden="true">You’ve got this</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-luck" aria-label="接好运"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-luck.webp"><span lang="en" aria-hidden="true">Good luck incoming</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-hush" aria-label="你再逼逼一句"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-hush.webp"><span lang="en" aria-hidden="true">Say that again. I dare you.</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-rain" aria-label="OpenX的救贖"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-rain.webp"><span lang="en" aria-hidden="true">The OpenX Redemption</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-empty" aria-label="力竭了"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-empty.webp"><span lang="en" aria-hidden="true">Running on empty</span></button>
+    <button type="button" aria-pressed="false" data-sticker="openx-numb" aria-label="麻了"><img alt="" width="256" height="256" loading="lazy" decoding="async" src="stickers/thumb/openx-numb.webp"><span lang="en" aria-hidden="true">I’m numb</span></button>
+  </div>
+  <div role="status" class="sticker-status"></div>
+</section>
+<div class="material-study">
+ <figure><video class="scene-loop " muted playsinline loop preload="none" data-src="../visual/ip-joint-loop.mp4" poster="../visual/ip-joint-poster.webp" aria-label="OpenX 机器人橙色金属关节"></video></figure>
+ <div><h3>关节与材质</h3><p>橙色金属环标出了双臂的转轴位置。手臂转动时，金属的锐利高光和白色外壳的柔和反光拉开对比，关节结构一眼就能看清。</p></div>
+</div>
+
+<section id="motion-study" aria-labelledby="motion-title">
+ <div class="motion-notes">
+  <h3 id="motion-title">动作设定</h3>
+  <dl>
+   <dt>机身</dt><dd>球形机身没有独立的颈部。角色转头时，面罩和机身一起转动。</dd>
+   <dt>双臂</dt><dd>两侧手臂可独立绕肩轴旋转。抬手时，肩轴向任意方向的偏摆不超过 4°。</dd>
+   <dt>天线</dt><dd>天线随转身轻摆，前后、左右两个方向的摆幅各控制在 ±3° 内。</dd>
+  </dl>
+ </div>
+ <figure><video class="scene-loop" muted playsinline loop preload="none" data-src="../visual/character-motion.mp4" poster="../visual/character-motion.webp" aria-label="旋转机身、抬臂与天线摆动演示"></video></figure>
+</section>
+<div id="bot-play" aria-label="OpenX Bot"></div>
+</section>
+<footer class="case-end"><a href="../../#work">全部作品</a><a href="../../divide/"><span>下一个案例</span> DIVIDE ↗</a></footer>
+</main>
+<div role="contentinfo" id="folio-foot" class="site-dock"></div>
+<script src="../../english.js?v=passage"></script><script src="../../language.js"></script>
+</body>
+</html>

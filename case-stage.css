@@ -1,0 +1,87 @@
+/* The film and its control bar share the viewport. Original files remain available in the second viewer. */
+dialog.series-view.case-stage[open]{display:block;--inset:var(--edge);--gap:clamp(28px,3.9vw,86px)}
+.case-stage .art-tools{position:absolute;inset:0 0 auto;height:var(--bar);z-index:6;pointer-events:none;color:#fff;background:linear-gradient(#0009,transparent);transition:background-color .25s}
+.case-stage.stage-reading .art-tools{background-color:#0b0b0bf7}
+.case-stage .art-tools button{pointer-events:auto}
+.case-stage .art-tools strong{font-size:clamp(16px,1.17vw,21px);margin-right:auto}
+.case-stage .series-name,.case-stage .series-cover figcaption{display:none}
+.case-stage .series-scroll{height:100%;padding:0;scrollbar-width:none;scroll-padding-top:var(--bar)}
+.case-stage .series-layout{display:block;padding-bottom:0;width:100%;max-width:none}
+.case-stage .series-cover:not([hidden]),.seed-case .series-cover{
+ position:relative;isolation:isolate;height:100svh;width:100%;max-width:none;overflow:hidden;margin:0;background:#080808
+}
+.case-stage .series-cover .series-image,.case-stage .series-cover .art-media{height:100%;max-height:none;width:100%;aspect-ratio:auto}
+.case-stage .series-cover .art-media :is(img,video){width:100%;height:100%;max-height:none;object-fit:cover}
+.case-stage.renew .series-cover{background:#e9ecf1}
+.case-stage.renew .series-cover .art-media img{object-fit:contain;max-width:none;box-shadow:none}
+.case-stage[data-case="Plankton"] .series-cover .art-media :is(img,video){object-fit:contain;background:black}
+.case-stage.plankton .stage-type h1{display:none}
+.case-stage .project-play{width:100%;height:100%;background:linear-gradient(#0001,#0007 53%,#0003)}
+.case-stage[data-case="CHAINISLE"] .project-play{background:linear-gradient(#08273270,#05202a95 55%,#082732ab),url("assets/series/chainisle/hall.webp") 54% 50%/cover}
+.case-stage .project-player:has(.project-play:not([hidden])) .project-film{object-fit:cover}
+.case-stage .project-title{position:absolute;left:50%;top:50%;translate:-50% -50%;width:90%;font:500 min(11vw,17svh)/.95 GuanSans,sans-serif;letter-spacing:-.073em;color:white;text-wrap:balance;text-align:center}
+.case-stage .project-title::after{content:"";display:inline-block;background:var(--red,#ff3925);width:.1em;height:.1em;margin-left:.06em}
+.case-stage .project-play span{position:relative;z-index:1}
+@media(max-aspect-ratio:1/1){
+ .case-stage.plankton .stage-type h1{display:block}
+ .case-stage[data-case="Plankton"] .series-cover .art-media :is(img,video){object-fit:cover}
+ .case-stage .project-title{font-size:16vw}
+}
+.case-stage .plate-group header button[hidden]{display:none}
+.case-stage .series-cover .art-media>.film-print{inset:0;transform:none;width:100%;height:100%;aspect-ratio:auto}
+.case-stage .series-cover .tide-print .print-title,.case-stage .series-cover .tide-print .print-story{bottom:11%}
+.case-stage .series-cover .horse-type{padding:calc(var(--bar) + 3vh) var(--edge) 13vh}
+.case-stage .series-cover .horse-type b{font-size:min(10vw,19vh)}
+.case-stage .series-cover .horse-type i{font-size:.96em}
+.stage-type{position:absolute;inset:0;z-index:3;pointer-events:none;display:grid;place-items:center;color:white;background:linear-gradient(transparent 76%,#0008)}
+.stage-type:has(h1){background:linear-gradient(#0001,#0004 45%,#0004 66%,#0009)}
+.stage-type h1{margin:0;font:500 min(11vw,21vh)/1 GuanSans,sans-serif;letter-spacing:-.067em;text-align:center;word-spacing:.07em}
+.stage-type h1 i{display:inline-block;width:.094em;height:.094em;background:#ff3424;margin-left:.07em}
+.renew .stage-type h1{font-size:min(7.75vw,13vh);letter-spacing:-.05em}
+.renew .stage-type{background:linear-gradient(#0002,#0006 47%,#0005 58%,#0009)}
+.stage-base{position:absolute;bottom:max(3svh,20px);inset-inline:var(--edge);display:flex;justify-content:space-between;font-size:clamp(14px,1.12vw,21px);font-variant-numeric:tabular-nums}
+.case-stage .series-plates{margin:0 var(--inset);padding:var(--gap) 0 calc(2 * var(--gap));min-width:0}
+.case-stage .series-plates:empty{display:none}
+.case-stage .series-plates:has(.project-player){padding-top:0}
+.case-stage .project-player{width:calc(100% + 2 * var(--inset));height:100svh;aspect-ratio:auto}
+.case-stage .project-player .project-film{object-fit:contain}
+.case-stage .series-plates>.series-note{margin:0;max-width:40em;align-self:center}
+.case-stage .series-plates>.plate-group,.case-stage.renew .series-plates>:is(.renew-0,.series-note),
+.case-stage:is(.paired-plates,[data-case="Medusa"]) .series-plates>.series-note{grid-column:1/-1}
+.case-stage .series-plates>.renew-0{width:100%;background:none}
+.case-stage .series-plates>.renew-0 img{max-height:none}
+.case-stage .series-plates:has(.plate-group)>.series-note:not(.exhibition-intro){margin-top:0}
+.case-stage.plankton .series-plates .plate-group{grid-row:3}
+.case-stage .series-plates>.plate-archive{max-width:none}
+.case-stage .series-plates>.plate-group{min-width:0;margin:0}
+.plate-group>header{display:flex;align-items:center;gap:clamp(8px,1.3vw,28px);margin:0 0 clamp(14px,1.5vw,28px)}
+.plate-group h2{margin:0 auto 0 0;font-weight:500;font-size:clamp(18px,1.58vw,30px);letter-spacing:-.035em}
+.plate-group output{font:450 clamp(13px,1vw,18px)/1 GuanSans,sans-serif;font-variant-numeric:tabular-nums}
+.plate-group header button{height:44px;width:44px;font:400 26px/1 Arial;cursor:pointer}
+.plate-group header button:last-child{margin-right:-10px}
+.plate-group header button:is(:hover,:focus-visible){color:#ff3424}
+.plate-group header button[aria-disabled=true]{color:#696969;cursor:default}
+.plate-track{position:relative;display:flex;align-items:flex-start;gap:clamp(14px,2vw,42px);overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;user-select:none}
+.plate-track::-webkit-scrollbar{display:none}
+.case-stage .plate-track>figure{flex:none;scroll-snap-align:start;width:auto;max-width:none;min-width:0;margin:0}
+.case-stage .plate-track>figure>.series-image{width:auto;max-width:100%;cursor:grab;overflow:hidden}
+.case-stage .plate-track>figure>.series-image img{display:block;width:auto;height:min(60svh,40vw);max-width:85vw;object-fit:contain;object-position:left center}
+.case-stage .plate-track figcaption{max-width:82vw;flex-wrap:wrap}
+.plate-track.dragging{scroll-snap-type:none}
+.case-stage .plate-track.dragging .series-image{cursor:grabbing}
+@media(max-width:760px){
+ .case-stage .series-plates{grid-template-columns:100%}
+ .case-stage .series-plates>.series-note{grid-column:1/-1}
+ .case-stage.plankton .series-plates .plate-group{grid-row:auto}
+ .case-stage .plate-track>figure>.series-image img{height:auto;width:82vw;max-height:64svh}
+ .case-stage .series-cover .tide-print .print-title{font-size:8vw;bottom:21%;left:var(--edge)}
+ .case-stage .series-cover .tide-print .print-story{font-size:3.4vw;bottom:10%;left:var(--edge);text-align:left}
+ .case-stage .series-cover .horse-type b{font-size:18vw}
+ .case-stage .series-cover .horse-type span{font-size:12px}
+ .case-stage .series-cover .horse-type{justify-content:flex-end;gap:14px}
+ .case-stage .art-tools strong{max-width:48vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .stage-type h1{font-size:14vw}
+ .renew .stage-type h1{font-size:8.4vw}
+}
+@media(prefers-reduced-motion:reduce){.case-stage .art-tools{transition:none}}
+

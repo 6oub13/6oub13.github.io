@@ -1,0 +1,13 @@
+/* One shared QR surface for both the persistent dock and About contact row. */
+.contact-icons{display:inline-flex;align-items:center;gap:4px;color:inherit}
+.contact-icons button{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;background:none;color:inherit;cursor:pointer;touch-action:manipulation}
+.contact-icons button svg{display:block;width:25px;height:25px}
+.contact-icons button:focus-visible{outline:2px solid #ff3424;outline-offset:3px}
+.contact-qr{position:fixed;z-index:9998;padding-block:8px;line-height:0}
+.contact-qr img,.contact-qr span{box-sizing:border-box;background:#fff;color:#151514;border-radius:6px;box-shadow:0 3px 20px #0005}
+.contact-qr img{width:min(225px,calc(100vw - 20px),calc(50vh - 50px));height:auto;aspect-ratio:1;object-fit:contain;filter:grayscale(1)}
+.contact-qr span{display:inline-block;padding:9px 14px;font:450 14px/1.5 var(--reading);white-space:nowrap}
+.contact-message{position:fixed;z-index:9999;left:50%;bottom:calc(var(--dock-h,52px) + 10px);transform:translateX(-50%);width:max-content;max-width:calc(100vw - 40px);padding:10px 16px;background:#f6f4ed;color:#151514;font:450 14px/1.5 var(--reading);box-sizing:border-box;text-align:center;border-radius:4px;pointer-events:none}
+.contact-qr[hidden],.contact-qr [hidden],.contact-message:empty{display:none!important}
+#about-contact .contact-icons{margin-left:-10px}
+@media(hover:hover){.contact-icons button:hover{color:#ff6556}}

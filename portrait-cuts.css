@@ -1,0 +1,75 @@
+/* Five equal cuts. All geometry stays inside the original single-screen intro. */
+.page-home main>#start{
+ --portrait:clamp(112svh,86vw,129svh);
+ --top:6svh;
+ --height:min(85svh,calc(var(--portrait) * .81));
+ --red-cut:#ff3424;
+ background:#fafafa;
+ z-index:2;
+}
+.page-home main>#start[inert]{visibility:hidden}
+#start .portrait-cuts{
+ position:absolute;left:71.8%;top:var(--top);transform:translateX(-50%);
+ width:var(--portrait);height:var(--portrait);isolation:isolate;
+}
+#start .portrait-cuts>img{width:100%;height:100%;display:block}
+#start .portrait-cuts.assembled>img{visibility:hidden}
+#start .cut{
+ position:absolute;left:0;top:calc(var(--portrait)*.05 + var(--height)*var(--n)/5);
+ height:calc(var(--height)/5 - 1.5px);width:100%;overflow:hidden;
+}
+#start .cut:last-child{height:var(--portrait)}
+#start .cut-paper{
+ position:absolute;inset:0 0 auto;top:calc(var(--portrait)*-.05 - var(--height)*var(--n)/5);
+ height:var(--portrait);width:100%;pointer-events:none;
+}
+#start .cut-face{background:url(assets/passage/museum-hero.webp) center / contain no-repeat;will-change:transform}
+#start .cut-reverse{
+ mask:url(assets/passage/museum-hero.webp) center / contain no-repeat;
+ background:#111 url(assets/series/plankton-1.webp) 86% calc(var(--portrait)*-.21 + var(--n)*var(--height)/5) / 46% auto no-repeat;
+ opacity:0;transition:opacity .32s;
+}
+#start .cut:nth-of-type(even) .cut-reverse{background-position-x:14%}
+#start .cut-reverse::after{content:"";position:absolute;inset:0;background:var(--red-cut);mix-blend-mode:screen;opacity:.87}
+#start .cut.active .cut-reverse{opacity:1;transition-duration:.15s}
+#start .cut::after{content:"";position:absolute;bottom:0;height:2px;background:var(--red-cut);left:18%;right:19%;transform:scaleX(0);transform-origin:left;transition:transform .4s var(--glide)}
+#start .cut:last-child::after{bottom:auto;top:0}
+#start .cut.active::after{transform:scaleX(1)}
+#start .imprint{position:absolute;left:7.45vw;top:49.5%;transform:translateY(-50%);text-align:left;z-index:1}
+#start .imprint h1{font:500 min(11vw,18svh)/.96 GuanSans,sans-serif;letter-spacing:-.075em;margin-left:-.044em}
+#start .imprint h1::after{content:none}
+#start .imprint h1 span{display:block;overflow:visible}
+#start .imprint h1 b{font:400 .93em/.88 GuanDisplay,GuanSans,sans-serif;letter-spacing:-.03em}
+#start .imprint h1 span:last-child::after{content:"";display:inline-block;background:var(--red-cut);width:.115em;height:.115em;margin-left:.055em}
+#start .imprint p{font-size:clamp(16px,min(1.45vw,2.6svh),32px);margin-top:clamp(25px,5.8svh,72px);letter-spacing:-.035em;line-height:1.32}
+#start .field-pause{background:#fafafa}
+#start .field-pause:hover{background:var(--red-cut)}
+#start .film-cuts{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+#start .film-cuts[hidden]{display:none}
+#start.crossing{pointer-events:none}
+.page-home:has(#start.reveal-right) #folio-nav[data-surface=paper] :is(.primary-links,.lang-switch),
+.page-home:has(#start.reveal-left) #folio-nav[data-surface=paper] .brand{color:#fff}
+@media(max-aspect-ratio:6/5){
+ .page-home main>#start{--portrait:97vw;--top:max(9svh,calc(100svh - var(--portrait)*.81));--height:calc(var(--portrait)*.76)}
+ #start .portrait-cuts{left:73%}
+ #start .imprint{left:5vw}
+}
+@media(max-aspect-ratio:9/10){
+ .page-home main>#start{--portrait:min(174vw,81svh);--top:max(34svh,calc(100svh - var(--portrait)*.85));--height:calc(100svh - var(--top) - var(--portrait)*.05)}
+ #start .portrait-cuts{left:54%}
+ #start .imprint{top:max(11.5svh,calc(var(--nav-h) + 18px));left:var(--edge);transform:none}
+ #start .imprint h1{font-size:min(14vw,8.6svh);line-height:1;word-spacing:.045em}
+ #start .imprint h1 span:first-child,#start .imprint h1 span:nth-child(2){display:inline}
+ #start .imprint p{margin-top:2svh;font-size:clamp(14px,3.4vw,22px)}
+ #start .explore{gap:6px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ #start .imprint h1{font-size:14svh}
+ #start .imprint p{font-size:13px;margin-top:14px}
+ #start .imprint{top:51%}
+ #start .explore,#start .field-pause{bottom:8px}
+}
+@media(prefers-reduced-motion:reduce){
+ #start .cut::after,#start .cut-reverse{transition:none}
+}
+

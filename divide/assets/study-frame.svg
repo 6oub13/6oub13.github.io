@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" fill="#111110">
+<defs>
+  <linearGradient id="tail"><stop stop-color="#ff3424"/><stop offset=".25" stop-color="#ff3424"/><stop offset="1" stop-color="#ff3424" stop-opacity="0"/></linearGradient>
+  <filter id="drag" x="-50%" y="-200%" width="200%" height="500%" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="15 10"/></filter>
+</defs>
+<g fill="url(#tail)" filter="url(#drag)"><rect x="601" y="716" width="281" height="27"/><rect x="601" y="770" width="343" height="27"/><rect x="601" y="824" width="245" height="27"/></g>
+<g transform="translate(262 446) scale(.676)"><path d="M510.102051 0C625.349807 0 737.05929 39.812585 826.329817 112.701665C915.600345 185.590746 976.950449 287.080722 1000 400C1000 400 1000 0 1000 0Z" transform="translate(0)"/><path d="M510.102051 0C625.349807 0 737.05929 39.812585 826.329817 112.701665C915.600345 185.590746 976.950449 287.080722 1000 400C1000 400 1000 0 1000 0Z" transform="translate(1000 0) scale(-1 1)"/><path d="M510.102051 0C625.349807 0 737.05929 39.812585 826.329817 112.701665C915.600345 185.590746 976.950449 287.080722 1000 400C1000 400 1000 0 1000 0Z" transform="translate(1000 1000) scale(-1 -1)"/><path d="M510.102051 0C625.349807 0 737.05929 39.812585 826.329817 112.701665C915.600345 185.590746 976.950449 287.080722 1000 400C1000 400 1000 0 1000 0Z" transform="translate(0 1000) scale(1 -1)"/><path fill="#ff3424" transform="translate(400 400)" d="M0 0C0 0 200 0 200 0C200 0 200 200 200 200C200 200 0 200 0 200Z"/></g>
+</svg>

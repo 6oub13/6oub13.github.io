@@ -1,0 +1,9 @@
+/* Fixed dark gallery chrome. Project artwork keeps its own paper and ink. */
+:root{--canvas:#0b0b0a;--text:#f6f4ed;--secondary:#bfbdba;--line:#484846;--action:#ff3424;--quiet-panel:#161615;--track-color:#92928e;color-scheme:dark}
+html[data-theme]{background:var(--canvas);color:var(--text);--bg:var(--canvas);--mute:var(--secondary);--ground:var(--canvas)}
+#folio-nav,#folio-foot{color:var(--text);background:var(--canvas)}
+.kinetic{color:var(--paper)}
+html[data-theme] body:has(#ox),html[data-theme] #ox{color:var(--text);background:var(--canvas)}
+html[data-theme] #ox .ox-group button,html[data-theme] #ox .ox-themes{color:var(--secondary)}
+html[data-theme] #ox .ox-group button:is([aria-pressed=true],:hover),html[data-theme] #ox .ox-step,html[data-theme] #ox .ox-themes button{color:var(--text)}
+.cinema:not(.theater){color:var(--text)}

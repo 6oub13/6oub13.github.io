@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0a">
+<title>OpenX ONE — 网站设计 — 99</title>
+<meta name="description" content="OpenX ONE 官网设计与前端开发，以及三维场景和产品影片。">
+<script src="../../theme.js"></script>
+<link rel="icon" href="../../divide/assets/sign.svg" type="image/svg+xml">
+
+<link rel="stylesheet" href="../../theme.css">
+<link rel="stylesheet" href="../screen.css">
+<script defer src="../../folio.js?v=passage"></script>
+<script defer src="../../film-controls.js"></script>
+<script defer src="../openx.js"></script>
+<script defer src="../../return.js?v=passage"></script>
+<link rel="stylesheet" href="../../reading.css">
+<link rel="stylesheet" href="../identity.css">
+<script defer src="../../contact.js"></script>
+<link rel="stylesheet" href="../../card-shapes.css">
+<link rel="stylesheet" href="../../link-states.css">
+<script defer src="../../link-states.js"></script>
+<link rel="stylesheet" href="../../film-controls.css">
+<link rel="stylesheet" href="../../folio.css?v=grid04">
+<link rel="stylesheet" href="showcase.css">
+<link rel="stylesheet" href="../../passage.css">
+<script defer src="../../passage.js"></script>
+</head>
+<body>
+<header id="folio-nav" data-current="website" data-depth="2"></header>
+<main id="ox" class="case-website">
+<header class="case-title"><h1 id="ox-title" lang="en">OpenX ONE</h1><nav class="case-index" aria-label="OpenX ONE 案例"><a href="../">品牌设计</a><a aria-current="page" href="../website/">网站设计</a><a href="../ip/">IP 设计</a></nav></header>
+<section class="chapter" id="renders" aria-labelledby="ox-title">
+<section id="interactions" aria-labelledby="interactions-title">
+<header><h2 id="interactions-title">官网交互</h2>
+<div role="tablist" aria-label="官网交互演示"><button id="tab-home" role="tab" aria-selected="false" aria-controls="demo-home" tabindex="-1">首页</button><button id="tab-prop" role="tab" aria-selected="true" aria-controls="demo-prop" tabindex="0">Prop-X</button><button id="tab-vip" role="tab" aria-selected="false" aria-controls="demo-vip" tabindex="-1">VIP 权益</button></div>
+<div class="device-switch" role="group" aria-label="显示设备"><button data-view="desktop" aria-pressed="true" aria-label="桌面版" title="桌面版"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M12 17v3m-5 0h10"/></svg></button><button data-view="mobile" aria-pressed="false" aria-label="手机版" title="手机版"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.25"/><path d="M10 19h4"/></svg></button></div></header>
+<div class="web-set" id="demo-home" role="tabpanel" aria-labelledby="tab-home" hidden>
+<div class="screen-pair">
+<div class="player demo">
+<video data-phone="../visual/scroll-mobile-home.mp4" data-cover="../visual/scroll-mobile-home.webp" loop muted playsinline preload="none" tabindex="0" data-src="../visual/scroll-home.mp4" poster="../visual/scroll-home.webp" aria-label="首页交互演示"></video>
+<div class="film-controls"></div>
+</div>
+<button class="other-device" aria-label="切换至手机版演示"><img src="../visual/scroll-mobile-home.webp" alt=""></button>
+</div>
+<p>切换策略视图，向下浏览交易所授权流程。</p>
+</div>
+<div class="web-set" id="demo-prop" role="tabpanel" aria-labelledby="tab-prop">
+<div class="screen-pair">
+<div class="player demo">
+<video data-phone="../visual/scroll-mobile-prop.mp4" data-cover="../visual/scroll-mobile-prop.webp" loop muted playsinline preload="none" tabindex="0" data-src="../visual/scroll-prop.mp4" poster="../visual/scroll-prop.webp" aria-label="Prop-X 交互演示"></video>
+<div class="film-controls"></div>
+</div>
+<button class="other-device" aria-label="切换至手机版演示"><img src="../visual/scroll-mobile-prop.webp" alt=""></button>
+</div>
+<p>Prop-X 片头在屏幕内播放。向下滚动，终端转向正面，考核方案随之出现。</p>
+</div>
+<div class="web-set" id="demo-vip" role="tabpanel" aria-labelledby="tab-vip" hidden>
+<div class="screen-pair">
+<div class="player demo">
+<video data-phone="../visual/scroll-mobile-vip.mp4" data-cover="../visual/scroll-mobile-vip.webp" loop muted playsinline preload="none" tabindex="0" data-src="../visual/scroll-vip.mp4" poster="../visual/scroll-vip.webp" aria-label="VIP 权益交互演示"></video>
+<div class="film-controls"></div>
+</div>
+<button class="other-device" aria-label="切换至手机版演示"><img src="../visual/scroll-mobile-vip.webp" alt=""></button>
+</div>
+<p>切换会员等级，拖动卡片查看细节，再向下浏览会员权益。</p>
+</div>
+</section>
+<div class="overview"><div><h2>项目概述</h2><p>OpenX ONE 同时包含策略工具、交易社群和 Prop-X 模拟考核。页面按交易者的阅读习惯分成动静两部分：具体怎么操作用产品影片直接演示，考核条件、分润比例和费用这类需要反复核对的信息留在页面上，随时可查。</p><a class="visit-openx" href="https://openxone.com/" target="_blank" rel="noopener noreferrer">查看官网 ↗</a></div><div><h2>项目信息</h2><dl><dt>视觉设计总监</dt><dd><a href="../../about/">99</a></dd><dt>品牌</dt><dd>OpenX ONE</dd><dt>设计范围</dt><dd>官网设计、前端开发、三维场景与产品影片</dd><dt>协作</dt><dd>App 界面设计协作</dd></dl></div></div>
+<figure id="trophy" class="scene case-banner trophy"><video class="scene-loop " muted playsinline loop preload="none" data-src="../visual/trophy-loop.mp4" poster="../visual/trophy-loop.webp" aria-label="首页 · Prop-X 模拟考核"></video><figcaption><h2>Prop-X 模拟考核</h2><p><span>用三维奖杯标出 Prop-X 考核入口，</span><span>把考核期限、盈利目标和分润比例并排放在一侧，</span><span>关键条款一眼就能对比。</span></p></figcaption></figure>
+<figure id="app-banner" class="scene case-banner phone-pair"><img src="../visual/app-preview.webp" width="3240" height="1512" loading="lazy" decoding="async" alt="OpenX App 行情与社群界面"><figcaption><h2>App 预览</h2><p><span>移动端预览并排展示了行情图表和社群动态两屏界面，</span><span>访客在下载之前，就能直接看清看盘工具的细节，</span><span>也了解社区里的交易讨论。</span></p></figcaption></figure>
+</section>
+<section id="product-films" class="chapter" aria-labelledby="film-heading">
+<header><h2 id="film-heading">产品影片</h2></header>
+<section class="film-panel" id="films" aria-labelledby="title-films">
+<div class="film-copy"><h3 id="title-films" lang="en">Web Silver</h3>
+<div class="film-description"><span>01:00</span><p class="ox-film-note">影片跟着交易者在网页端里的操作顺序走，用实机界面串联起策略筛选、数据对比、直播讲解和交易终端。</p></div></div>
+<div class="player">
+<video muted playsinline preload="none" tabindex="0" data-src="../motion/web-silver-v19.mp4" poster="../motion/web-silver.jpg" aria-label="Web Silver　空格播放或暂停　方向键快进或快退"></video>
+<div class="film-controls" data-timeline="Web Silver 播放进度"></div>
+</div>
+</section>
+<section class="film-panel" id="app" aria-labelledby="title-app">
+<div class="film-copy"><h3 id="title-app" lang="en">App Silver</h3>
+<div class="film-description"><span>00:26</span><p class="ox-film-note">在三维机身和界面特写之间交替切换，把手机端的看盘图表、行情追踪和即时提醒拆开拍清楚，小屏上也能看清每一步操作。</p></div></div>
+<div class="player">
+<video muted playsinline preload="none" tabindex="0" data-src="../motion/app-silver-v16.mp4" poster="../motion/app-silver.jpg" aria-label="App Silver　空格播放或暂停　方向键快进或快退"></video>
+<div class="film-controls" data-timeline="App Silver 播放进度"></div>
+</div>
+</section>
+<section class="film-panel" id="propx" aria-labelledby="title-propx">
+<div class="film-copy"><h3 id="title-propx" lang="en">Prop-X</h3>
+<div class="film-description"><span>00:32</span><p class="ox-film-note">介绍 Prop-X 模拟考核、结算比例和交易终端。横版和竖版分别重新排版，让关键数字在电脑和手机上都读得清。</p></div></div>
+<div class="player">
+<video muted playsinline preload="none" tabindex="0" data-src="../motion/prop-x-film.mp4" data-phone="../motion/prop-x-phone.mp4" data-cover="../motion/prop-x-phone.jpg" poster="../motion/prop-x-film.jpg" aria-label="Prop-X　空格播放或暂停　方向键快进或快退"></video>
+<div class="film-controls" data-timeline="Prop-X 播放进度"></div>
+</div>
+</section>
+</section>
+<footer class="case-end"><a href="../../#work">全部作品</a><a href="../ip/"><span>下一部分</span> IP 设计 ↗</a></footer>
+</main>
+<div role="contentinfo" id="folio-foot" class="site-dock"></div>
+<script src="../../english.js?v=passage"></script><script src="../../language.js"></script>
+</body>
+</html>

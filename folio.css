@@ -1,0 +1,52 @@
+@font-face{font-family:GuanSans;src:url("divide/assets/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:GuanDisplay;src:url("divide/assets/DIVIDE-Display.woff2") format("woff2");font-display:swap}
+:root{--head-size:clamp(68px,5.5vw,94px);--foot-size:clamp(52px,3.9vw,64px);--nav-h:calc(var(--head-size) + env(safe-area-inset-top));--dock-h:calc(var(--foot-size) + env(safe-area-inset-bottom));scroll-padding-block:calc(var(--nav-h) + 12px) calc(var(--dock-h) + 12px)}
+body{padding-bottom:var(--dock-h)}body:not(.page-home){padding-top:var(--nav-h)}
+#folio-nav,#folio-foot.site-dock{box-sizing:border-box;position:fixed;inset-inline:0;display:flex;align-items:center;padding-inline:var(--chrome-edge,4vw);color:#f6f4ed;background:#0b0b0a;background:rgb(11 11 10/.95);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);font:450 clamp(15px,1.13vw,21px)/1.4 var(--reading,GuanSans,sans-serif);-webkit-font-smoothing:antialiased;letter-spacing:normal;margin:0}
+:is(#folio-nav,#folio-foot) :is(a,button){font:inherit;cursor:pointer;touch-action:manipulation;color:inherit;letter-spacing:inherit;background:none;border:0;padding:0;text-decoration:none;display:flex;align-items:center;justify-content:center;min-height:44px;transition:color .18s}
+:is(#folio-nav,#folio-foot) :is(a,button):focus-visible{outline:2px solid #ff3424;outline-offset:3px}
+#folio-nav{top:0;height:var(--nav-h);padding-top:env(safe-area-inset-top);gap:clamp(20px,3.5vw,56px);z-index:104}
+#folio-nav .brand{gap:.65em;flex:none}#folio-nav .brand img{width:clamp(27px,2.65vw,50px);height:auto}#folio-nav .brand>span{font:400 clamp(28px,2.86vw,54px)/1 GuanDisplay,sans-serif;position:relative;top:.06em}
+#folio-nav .primary-links{margin-left:auto;display:flex;align-items:center;gap:clamp(24px,3vw,52px);white-space:nowrap}
+#folio-nav .primary-links a{position:relative}
+#folio-nav .primary-links a[aria-current]::before{content:"";position:absolute;right:calc(100% + .55em);width:4px;height:4px;background:#ff3424}
+#folio-nav .site-settings{display:flex;align-items:center;flex:none;margin:0;--switch-ink:#f6f4ed;--switch-bg:#0b0b0a}
+#folio-nav .lang-switch{display:flex;align-items:center;gap:0}
+#folio-nav .lang-switch::before,#folio-nav .lang-switch::after{display:none}
+#folio-nav .lang-switch button{width:36px;min-height:44px;font-size:13px;font-weight:500;padding:0!important}
+#folio-nav .lang-switch button span{border-radius:0;background:none!important;color:#a7a7a2;transition:color .18s}
+#folio-nav .lang-switch button[aria-pressed=true] span{color:#f6f4ed}
+#folio-nav .lang-switch button+button{position:relative;margin-left:7px}
+#folio-nav .lang-switch button+button::before{content:"/";position:absolute;left:-6px;font-size:12px;color:#72726e}
+#folio-foot.site-dock{bottom:0;z-index:101;justify-content:space-between;height:var(--dock-h);padding-block:0 env(safe-area-inset-bottom);font-size:clamp(13px,.96vw,17px);line-height:1.25}
+#folio-foot .site-credit{white-space:nowrap;font-size:.92em;letter-spacing:.02em}
+#folio-foot .dock-actions{display:flex;align-items:center;gap:clamp(14px,2.1vw,40px)}
+#folio-foot .contact-icons{gap:4px;margin:0}#folio-foot .contact-icons button{width:44px;height:44px;border-radius:0;background:none;color:inherit}#folio-foot .contact-icons button::before{display:none}#folio-foot .contact-icons button svg{width:23px;height:23px}
+#folio-foot .site-up{width:44px;margin-right:-11px}#folio-foot .site-up svg{transition:transform .2s}
+@media(hover:hover){#folio-nav :is(a,button):hover,#folio-foot :is(a,button):hover{color:#ff6556}#folio-foot .site-up:hover svg{transform:translateY(-2px)}#folio-nav .lang-switch button:hover span{color:#ff6556}}
+body .contact-message{bottom:calc(var(--dock-h) + 10px)}
+body:has(:is(.theater,.player.full)) :is(#folio-nav,#folio-foot){display:none}
+/* The shared signature lives in page flow, above the fixed contact dock. */
+body .folio-signature{box-sizing:border-box;position:relative;isolation:isolate;overflow:hidden;margin:0;bottom:auto;background:#ff3424;color:#111110;padding:clamp(32px,5vw,104px) var(--read-edge,6.25vw)}
+body .folio-signature.case-signoff{padding-bottom:clamp(12px,2vw,38px)}
+.folio-signature .folio-lockup{width:100%;aspect-ratio:6577.204102/1400;user-select:none}
+.folio-lockup svg{display:block;width:100%;height:auto}
+.folio-lockup .glyph-ink,.folio-lockup .glyph-guide{pointer-events:none}
+.folio-lockup .glyph-ink{fill:currentColor;transition:fill .19s ease-out}
+.folio-lockup .glyph-guide{fill:none;stroke:currentColor;stroke-width:1px;opacity:0;transition:opacity .19s ease-out}
+.folio-lockup .is-over .glyph-guide{opacity:.32;transition-duration:.12s}
+.folio-lockup .is-over .glyph-ink{fill:#f6f4ed;transition:fill .16s ease-out calc(24ms + var(--step)*34ms)}
+/* A new glyph takes over immediately. Leaving the lockup lets the last one fade. */
+.folio-lockup:has(.is-over) [data-glyph]:not(.is-over) path{transition:none}
+@media(prefers-reduced-motion:reduce){
+ .folio-lockup [data-glyph] path,.folio-lockup .is-over .glyph-ink{transition:none}
+}
+#top .cinema:not(.theater){padding:0}#top .cinema:not(.theater) #film{max-height:calc(100svh - var(--nav-h) - var(--dock-h))}
+@media(max-width:760px){:root{--head-size:66px;--foot-size:52px}#folio-nav{font-size:14px;gap:clamp(12px,4vw,24px)}#folio-nav .brand{gap:7px}#folio-nav .brand img{width:23px}#folio-nav .brand>span{font-size:23px}#folio-nav .primary-links{gap:22px}#folio-nav .lang-switch button{width:29px;font-size:12px}}
+@media(max-width:379px){#folio-nav{gap:11px}#folio-nav .brand>span{font-size:19px}#folio-nav .brand img{width:19px}#folio-nav .primary-links{gap:17px}#folio-nav .lang-switch button{width:25px}#folio-nav .lang-switch button+button{margin-left:5px}}
+@media(max-height:560px){
+ :root{--head-size:50px;--foot-size:46px}
+ body .folio-signature.case-signoff{padding-block:2svh}
+ .folio-signature.case-signoff nav{margin-top:2.5svh}
+}
+@media(prefers-reduced-motion:reduce){:is(#folio-nav,#folio-foot) *{transition:none!important}}

@@ -1,0 +1,175 @@
+@font-face{font-family:Archivo;src:url("divide/assets/archivo.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--reading:Archivo,"PingFang SC","PingFang TC","Microsoft YaHei","Noto Sans CJK SC",sans-serif}
+:where(html) body :is(p,h1,h2,h3,h4,dt,dd,small,figcaption,button,label,nav a,.byline,.tile-caption,.tile-kind,.chapter header,.links,.sitemap,.caption,.foot-live,.story-tags,.intro-text,output,.skip,.pill,.index-line){font-family:var(--reading)!important}
+:where(html) body p{line-break:strict;word-break:normal;overflow-wrap:break-word;text-wrap:pretty}
+html[lang=zh-CN] :is(.bio,.story-about,.spread,#ox .overview,#ox .chapter-intro,#ox .material-study) p,
+html[lang=zh-CN] #ox .ox-film-note{text-wrap:balance}
+:where(html) body :is(h1,h2,h3){line-break:strict;text-wrap:balance}
+:where(html) body #folio-nav .fn-brand,:where(html) body .brand span,:where(html) body .colophon a{font-family:Divide,GuanDisplay,sans-serif!important}
+/* A shared avatar cut from the original DIVIDE symbol. */
+.profile-mark{display:grid;place-items:center;flex:none;width:var(--portrait,clamp(36px,2.6vw,46px));aspect-ratio:1;border-radius:50%;background:#ff3424}
+.profile-mark::before{content:"";display:block;width:55%;aspect-ratio:1;mask:url("divide/assets/sign.svg") center/contain no-repeat;background:#0b0b0a}
+
+/* Language and appearance are settings, separate from the work index. */
+.site-settings,.lang-switch{display:flex;align-items:center;flex:none}
+.site-settings{gap:clamp(4px,.65vw,16px);justify-self:end}
+.lang-switch{position:relative;isolation:isolate}
+.lang-switch::before{content:"";position:absolute;inset:5px 0;border:1px solid currentColor;border-radius:40px;opacity:.32;pointer-events:none}
+.lang-switch button,#top .rail .lang-switch button{display:grid;place-items:center;width:39px;min-width:0;min-height:44px;cursor:pointer;white-space:nowrap;border:0;background:none;color:inherit;font-size:13px;font-weight:550;letter-spacing:0;padding:0;touch-action:manipulation}
+.lang-switch button:first-child,#top .rail .lang-switch button:first-child{padding-left:3px}
+.lang-switch button:last-child,#top .rail .lang-switch button:last-child{padding-right:3px}
+.lang-switch span{display:grid;place-items:center;width:100%;height:28px;line-height:1;border-radius:40px;box-sizing:border-box}
+.lang-switch::after{content:"";position:absolute;inset:8px 50% 8px 3px;background:var(--switch-ink,var(--text));border-radius:40px;z-index:-1;pointer-events:none}
+.lang-switch:has([data-language=en][aria-pressed=true])::after{transform:translateX(100%)}
+.lang-switch button[aria-pressed=true] span{color:var(--switch-bg,var(--canvas,var(--paper)))}
+@media(max-width:760px){.lang-switch::after{inset-block:9px}}
+@media(prefers-reduced-motion:no-preference){
+ .lang-switch::after{transition:transform .22s cubic-bezier(.22,.8,.25,1)}
+ .lang-switch button span{transition:color .16s}
+ .theme-toggle svg{transition:transform .28s cubic-bezier(.22,.8,.25,1)}
+}
+@media (forced-colors:active){.lang-switch button[aria-pressed=true] span{outline:1px solid}}
+.lang-switch button[aria-pressed="false"]:hover span{background:color-mix(in srgb,currentColor 10%,transparent)}
+.site-settings button:focus-visible,#folio-nav .site-settings button:focus-visible{outline:2px solid currentColor;outline-offset:-2px;border-radius:16px}
+html[lang=en] #ox .ox-subtitle{gap:1.45em}
+html[lang=en] #ox p{line-height:1.6}
+html[lang=en] .major a{letter-spacing:-.03em}
+@media(max-width:760px){
+ #folio-nav nav{gap:clamp(10px,3vw,19px);font-size:14px}
+ #folio-nav{gap:8px}
+ #folio-nav .theme-toggle,.page-home #folio-nav .theme-toggle{width:36px}
+ #folio-nav .site-settings,.rail .site-settings{gap:1px}
+ .lang-switch button,#top .rail .lang-switch button{font-size:12px;width:32px}
+ .lang-switch::before{inset:6px 0}
+ .lang-switch span{height:26px}
+ .page-home .site-settings{margin-right:10px}
+ html[lang=en] #ox .ox-subtitle{gap:.8em}
+}
+@media(max-width:475px){
+ #folio-nav .fn-home img{width:20px}
+ #folio-nav .fn-home .fn-brand{font-size:16px}
+ #folio-nav nav{gap:clamp(8px,2.65vw,12px);font-size:13px}
+ html[lang=en] #folio-nav .fn-home .fn-brand{font-size:14px}
+ .page-home #folio-nav .brand{gap:7px}
+ .page-home #folio-nav .brand img{width:23px}
+ .page-home #folio-nav .brand span{font-size:23px}
+ .page-home #folio-nav .toggle{gap:7px}
+ .page-home .site-settings{margin-right:8px}
+ #top .rail #seek{min-width:0}
+}
+@media(max-width:379px){
+ #folio-nav .fn-home .fn-brand{display:none}
+ .page-home #folio-nav .brand span{font-size:19px}
+ .page-home #folio-nav .brand img{width:19px}
+ .page-home #folio-nav .toggle span{display:none}
+}
+
+/* The same two contact actions sit beside the name or sign-off. */
+.contact-icons{display:inline-flex;gap:4px;align-items:center;vertical-align:middle;color:inherit}
+.contact-icons button{color:inherit;background:none;border:0;padding:0;display:grid;place-items:center;width:44px;height:44px;cursor:pointer;touch-action:manipulation}
+.contact-icons button:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+@media (any-hover:hover){.contact-icons button:hover{opacity:.76}}
+.contact-icons button:active{opacity:.62}
+.contact-icons button svg,#folio-foot .contact-icons svg{display:block;width:25px;height:25px}
+.contact-message{position:fixed;z-index:9999;bottom:max(24px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 48px);background:#151514;color:#f6f4ed;font:450 14px/1.6 var(--reading);padding:11px 18px;box-sizing:border-box;box-shadow:0 2px 20px #0002;border-radius:6px;text-align:center;pointer-events:none}
+.contact-qr{position:fixed;z-index:9998;padding-block:8px;line-height:0}
+.contact-qr img,.contact-qr span{box-sizing:border-box;background:#fff;color:#151514;border-radius:8px;box-shadow:0 3px 20px #0002,0 0 0 1px #0001}
+.contact-qr img{width:min(225px,calc(100vw - 20px),calc(50vh - 50px));height:auto;aspect-ratio:1;object-fit:contain}
+.contact-qr span{display:inline-block;padding:9px 14px;font:450 14px/1.5 var(--reading);white-space:nowrap}
+.contact-qr[hidden],.contact-qr [hidden],.contact-message:empty{display:none}
+html[data-theme=dark] .contact-message{background:#f6f4ed;color:#151514}
+/* Text and gallery rows share a measure. Full-bleed scenes and looping films keep the viewport. */
+:root{
+ --read-edge:max(clamp(20px,6.25vw,112px),calc((100% - 1800px)/2));
+ --chrome-edge:clamp(20px,4vw,56px);
+}
+.page-home main>.gutter,.page-home #home-end.gutter{padding-inline:var(--read-edge)}
+.page-home #folio-nav{inset-inline:0;padding-inline:var(--chrome-edge)}
+.page-work main,body:has(.profile-heading) main,.story-info{margin-inline:var(--read-edge)}
+body:not(.page-home) :is(#folio-nav,#folio-foot){padding-inline:var(--chrome-edge)}
+body #ox{--pad:var(--read-edge)}
+#ox .overview{gap:clamp(40px,8vw,148px)}
+@media(min-width:1600px){
+ .page-home .lead{grid-template-columns:minmax(0,1fr) minmax(18em,auto);gap:min(6vw,108px)}
+ #ox .case-title h1{font-size:min(6.45vw,116px)}
+}
+@media(max-width:800px){
+ #ox .overview{gap:34px}
+ :root{--chrome-edge:clamp(16px,5vw,30px)}
+}
+
+/* The identity tools align with the case text. Wide film and relief plates retain the art direction. */
+#story .story-info,.diptych,#specimen,.typefolio,.instruments,.contact-sheet{--edge:var(--read-edge)}
+#story .story-info,main :is(.full-plate,.spread,.fan,.window-film,.campaign,.gallery),#light .project-stills{margin-inline:var(--read-edge)}
+main .fan{height:auto;aspect-ratio:1/.60}
+@media(max-width:730px){main .fan{aspect-ratio:1/1.14}}
+
+/* Keep navigation native so history can restore the original scroll and focus. */
+@media(prefers-reduced-motion:no-preference){
+ .page-work .wall .tile, .profile-heading, .bio, #ox .case-title, #ox .case-title+.chapter > :first-child{
+   animation:case-enter .38s cubic-bezier(.2,.75,.26,1) backwards;
+ }
+ .page-work .wall .tile:nth-child(even), .bio, #ox .case-title+.chapter > :first-child{animation-delay:.05s}
+ @keyframes case-enter{from{opacity:0;transform:translateY(10px)}}
+}
+#folio-nav button,.contact-icons button,.case-index a,.links a{touch-action:manipulation}
+@media (pointer:coarse){
+ .page-home .sitemap :is(a,button){min-height:44px}
+ .page-home .sitemap>div{gap:1px}
+ #folio-nav .site-settings .theme-toggle{margin-right:0}
+}
+
+/* Project credits: a quiet, compact information column beside the unchanged case copy. */
+#ox .overview > div:has(> dl),
+#story .story-credits{min-width:0;align-self:start}
+#ox .overview > div > dl,
+#story .story-credits > dl{
+ display:grid;
+ grid-template-columns:fit-content(10.5em) minmax(0,1fr);
+ align-items:baseline;
+ column-gap:clamp(18px,1.35vw,26px);
+ row-gap:.72em;
+ margin:0;
+ padding-top:.16em;
+ font-family:var(--reading);
+ font-size:clamp(15px,.89vw,16px);
+ font-weight:430;
+ line-height:1.6;
+ letter-spacing:0;
+}
+#ox .overview > div > dl > dt,
+#story .story-credits > dl > dt{
+ min-width:0;max-width:10.5em;
+ margin:0;
+ color:#96968f;
+ font-weight:400;
+ white-space:normal;
+ word-break:normal;
+ overflow-wrap:normal;
+}
+#ox .overview > div > dl > dd,
+#story .story-credits > dl > dd{
+ min-width:0;margin:0;
+ color:#deddd6;
+ text-align:left;
+ font-weight:430;
+ word-break:normal;
+ overflow-wrap:break-word;
+ text-wrap:pretty;
+}
+#ox .overview > div > dl > dd a,
+#story .story-credits > dl > dd a{font:inherit;line-height:inherit;min-height:0}
+#story .story-credits{width:clamp(300px,29vw,470px);max-width:100%}
+@media(max-width:800px){
+ #ox .overview > div > dl,
+ #story .story-credits > dl{
+  grid-template-columns:fit-content(36%) minmax(0,1fr);
+  column-gap:18px;
+  row-gap:.8em;
+  padding-top:0;
+  font-size:15px;
+ }
+ #ox .overview > div > dl > dt,
+ #story .story-credits > dl > dt{max-width:none}
+}
+@media(max-width:730px){#story .story-credits{width:100%}}
