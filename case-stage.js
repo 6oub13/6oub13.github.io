@@ -122,7 +122,7 @@
      text.className='stage-type';
      const title=document.createElement('h1');
      const label=shot.querySelector('figcaption b').textContent;
-     if(!['Medusa','Red Horse','A Waltz with Jellyfish','Macao'].includes(name)){
+     if(!['Medusa','A Waltz with Jellyfish','Macao'].includes(name)){
        title.textContent=label;title.append(document.createElement('i'));text.append(title);
      }
      const footer=document.createElement('div');footer.className='stage-base';

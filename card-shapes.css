@@ -28,7 +28,7 @@
    0 var(--cut-a), var(--cut-tl) var(--cut-a), var(--cut-tl) var(--cut-tl), var(--cut-a) var(--cut-tl)
  );
  @media(prefers-reduced-motion:no-preference){
-   transition:clip-path .34s var(--divide-card-ease),filter .38s ease,transform .22s var(--divide-card-ease);
+   transition:clip-path .34s var(--divide-card-ease),filter var(--cover-fade,.38s ease),transform .22s var(--divide-card-ease);
  }
  &:focus-visible,&:has(:focus-visible){--cut-open:1}
  @media(hover:hover) and (pointer:fine){

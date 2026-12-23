@@ -12,12 +12,12 @@
   "poster": "film-poster",
   "label": "香港 Web3 嘉年华现场短片",
   "chapters": [
-   ["指针离开了屏幕","2026 年 4 月，香港会议展览中心","在屏幕上，指针往往比我们先到一步。它在一个名字上停一停，我们才决定要不要点进去。我负责 CHAINISLE 在香港 Web3 嘉年华的参展设计，想把点击前的这一刻搬进展馆。隔着人群，先看见高处的橙色标志。再走近几步，就能看见一枚银色的指针。",[["g16-2760",2760,1842,"G16 展位全景"]]],
-   ["它从哪里来？","","我在指针后面留了一段白色虚线，从接待台后面绕上来，拐了两个弯。顺着它往上看，箭头正对着背板上的标题。标题下方，四项服务沿着另一条曲线依次排开。",[["backdrop",2560,2164,"背板平面稿"],["counter",2160,1442,"背板与接待台"]]],
-   ["轮到谁说话","","采访时，指针的角色交给了话筒。话筒递向谁，镜头里的注意力就落在谁身上。我把白色标志放在橙色麦牌的侧面，拍到近景时，它刚好留在说话的人身旁。",[["mic-proof.png",584,630,"麦牌设计效果图"],["microphones",2160,1442,"麦牌实物 · 左侧为 CHAINISLE"]]],
-   ["把展位折进口袋","","折页合起来，封面只露出那段虚线的末尾。手指压住折痕，把纸摊开，展位上隔着几步才能看完的内容，现在一只手就能拿走。翻到背面，还可以换一种语言读。",[["zh",2560,1888,"中文折页"],["en",2560,1886,"英文折页"]],"fold"],
-   ["走进人群","","离开展位，指路的是穿着黑色 T 恤的工作人员。我把白色标志和品牌名并排放在胸前。人一转身，衣服有了褶皱，几个字母会暂时藏起来，走动时又露出来。",[["jersey194",2100,2800,"活动 T 恤 · 三维渲染"]]],
-   ["下一次，指向哪里？","","我把那枚银色指针也做成了贴纸。展位拆掉以后，它或许还贴在某台电脑上，指着一道划痕，或是另一个人留下的贴纸。这一次，往哪里指，由揭下它的人决定。",[["decals",1380,1872,"整版贴纸"]]]
+   ["将光标带入展馆空间","2026 年 4 月，香港会议展览中心","主导 CHAINISLE 于 2026 香港 Web3 嘉年华的整体参展设计。方案将数字界面中的“光标”转译为贯穿空间与物料的核心符号：远距视线先由高位品牌橙色门头建立识别，走近后由立体银色指针将注意力收拢至展位主体。",[["g16-2760",2760,1842,"G16 展位全景"]]],
+   ["背板动线与视觉层级","","立体银色光标下方衔接一条白色虚线，由接待台后方顺势升起并引导视线直指主标题；主标题之下，四项核心服务沿波形曲线依次排布，与右侧立体视觉形成均衡的版面配重。",[["backdrop",2560,2164,"背板平面稿"],["counter",2160,1442,"背板与接待台"]]],
+   ["镜头内的品牌露出","","针对现场访谈的中近景构图，常规高位门头容易移出画框。橙色麦牌侧面置入高对比白色标志，保证话筒递向受访者时，品牌识别始终稳定留在特写镜头内。",[["mic-proof.png",584,630,"麦牌设计效果图"],["microphones",2160,1442,"麦牌实物 · 左侧为 CHAINISLE"]]],
+   ["双语折页与便携信息结构","","三折页延续展位主视觉语法，合拢时以立体光标与虚线末尾构成封面焦点，展开后将展位核心服务收拢为单手可读的三栏结构；正反双面分别独立排版中英文，保持一致的阅读顺序。",[["zh",2560,1888,"中文折页"],["en",2560,1886,"英文折页"]],"fold"],
+   ["场内流动识别","","工作人员制服选用纯黑基底，胸前以高对比白色并排落置图形与字标，在展馆高密度人流中形成清晰、克制的流动识别点。",[["jersey194",2100,2800,"活动 T 恤 · 三维渲染"]]],
+   ["独立模切贴纸延展","","全套视觉符号同步延展为八款独立模切贴纸，将品牌标志、字标与银色光标拆分为可自由组合的轻量载体，让展位视觉在散场后持续留存于日常设备与个人物品之上。",[["decals",1380,1872,"整版贴纸"]]]
   ]
  },
  "OpenX Goods": {
@@ -28,9 +28,9 @@
   "label": "OpenX 品牌周边宣传片",
   "chapters": [
    [
-    "从胸前到背后",
+    "服饰正面与背幅系统",
     "OpenX ONE，2026 年",
-    "我把橙色留在胸口，只有一枚小小的标志。转到背面，标志里的圆点和斜线被拉长，沿着肩背排成三行。卫衣和短袖用了同一组图形。",
+    "服饰系列在正反两面拉开识别密度：胸口仅以小尺度橙色标志配克制标语点睛，背部则将标志中的圆点与斜切笔画放大重构，与三行宣言排版咬合，形成卫衣与短袖共用的图形骨架。",
     [
      ['hood',1920,1358,'卫衣正反面'],
      ['fit',1536,1024,'卫衣与卫裤搭配'],
@@ -39,27 +39,27 @@
     ]
    ],
    [
-    "帽檐与袜口",
+    "小尺度与单色适配",
     "",
-    "帽子正面保留橙色，袜口只用黑白两色。两件东西并排放，能看出同一枚标志在不同大小下的样子。",
+    "棒球帽正面保留标志性品牌橙色，袜口则收敛为纯黑白反差。两类配饰并置检验了同一图形在不同刺绣、织造工艺与极小尺度下的轮廓精度。",
     [
      ['cap',1920,1920,'棒球帽正面'],
      ['socks',1920,1440,'黑白袜款']
     ]
    ],
    [
-    "方巾的四个角",
+    "对称纹样与折叠显露",
     "",
-    "方巾对折以后，正中的图案就藏了起来。我沿四边排了一圈小标志，系好以后，露出来的三角上还看得到它们。",
+    "黑金方巾以 OpenX 标志为母题构建中心放射与四边回环纹样。版面围绕对角折叠后的实际可见区域布图，确保系戴后外露的三角区依然呈现完整的品牌识别。",
     [
      ['silk',1920,1920,'黑金方巾图案'],
      ['knot',1920,1080,'方巾系法']
     ]
    ],
    [
-    "盒盖上的银线",
+    "礼盒材质与开盒秩序",
     "",
-    "盒盖上压着两道细线，在标志两边停住。光线斜着扫过来，烫银的字才从黑色纸面上亮起来。掀开盒盖，信封就放在最上面。",
+    "哑黑礼盒以盒盖精细压线衔接标志，侧腰嵌入一线品牌橙色光缝，在斜光下通过烫银字标建立低饱和的质感层次。掀盖后信封居中托出，构成完整的开盒仪式。",
     [
      ['box',1920,1080,'礼盒外观'],
      ['foil',1920,1080,'盒盖烫银细节'],
@@ -78,7 +78,6 @@
   RENEW:group('assets/series/renew/','map.jpg','49.jpg','55.jpg','56.jpg','57.jpg','spread-0.jpg','spread-1.jpg','spread-2.jpg','spread-3.jpg','spread-4.jpg'),
   Interwoven:group('assets/series/interwoven/','still','spines','underside','rind','night','print.jpg','billboard','lightboxes'),
   Museum:study('museum-187','museum-410','museum-lids','museum-final'),
-  'Red Horse':study('horse','horse-lit','horse-print.jpg','horse-edition'),
   'Double Nine':study('nine-lit','nine-print.jpg','nine-edition'),
   Macao:group('assets/series/macao/','poster','gateway','assembly','frame','history','archive','gallery','model','streets','bamboo','interviews','voices','map','map-print','outdoor'),
 
@@ -87,40 +86,39 @@
  };
  const notes={
 
-  "Medusa": "我把镜头停在石像前。底鼓一响，整排顶灯穿过雾，照亮蛇鳞。字隐进雾里，一圈红光从蛇群背后升起来。鼓声停了一瞬，只剩一道窄光从蛇眼前扫过。",
-  "Red Horse": "我把镜头停在马迈步之前。它轻轻抬头，红光越过鬃毛，沿着马鞍滑下去。做成纸上海报时，我把这一瞬间的红铺到了画框外。",
-  "A Waltz with Jellyfish": "她死在最后一支舞里。海水带走了剧院的屋顶、座椅和地板，却让她的身体完好如初。许多年后，一只水母碰到了她的指尖，沿着手臂游了一圈。第二只、第三只也跟了上来。每逢潮起，它们就替她跳完那支舞。",
-  "Museum": "我把同一张脸放在一排展台上。镜头推近时，眼睛、嘴唇和整张脸交替闪回。黑白画面里的眼睑刚一张开，颜色就回来了。",
-  "Gold Teeth": "舌头往外顶，铁丝顺着舌面滑向一侧，停了一下，又慢慢转回来。F、X、X、U 在齿间错开，红胶囊翻了个身，蓝色那颗只挪了一小段。",
-  "Double Nine": "我把两个 9 分开，给中间的手势留出位置。背景只留一层群青色的细纹。唱片抽出一半，黑胶的圆弧接上了封套右边的 9。",
-  "Tunnel Chase": "车身的转折很难在暗处看清。一条反光沿着钣金表面移动，把轮拱、肩线和尾灯依次带出来。",
-  "Plankton": "两张脸一正一倒。细线在眉骨和颧骨处织得很密，到了额头就松开，顺着水流漂向另一侧的肩颈。把画面倒过来看，刚才还在散开的那张脸，像是又被一针一针织了回来。",
+  "Medusa": "以固定机位锁定石膏人像，全片围绕低频底鼓构建声画同步的灯光编程：顶灯穿透冷雾瞬间勾出蛇鳞质感，片名字标随雾气消隐，逆光红环在蛇群后方升起，再以鼓点骤停与一道窄光扫过蛇眼完成收束。",
+  "A Waltz with Jellyfish": "一座被海水淹没的剧院，时间在舞者的最后一支舞中定格。深蓝水体褪去了观众席与舞台，只留下静止的身姿与漂浮的水母群；随着潮汐涌动，半透明伞盖与触须环绕她起伏盘旋，在失重的水下空间里续完未尽的舞段。",
+  "Museum": "在暗色展陈空间内建立重复的红色展台阵列，将同一张面孔复制为冷峻的雕像群。镜头在缓缓推进中以高速闪回切入眼、唇与全景，直至黑白特写里的眼睑睁开，色彩瞬间回归，完成从静物展品到主体觉醒的反转。",
+  "Gold Teeth": "以极近微距镜头压缩视觉压迫感，在锈蚀铁丝、镜面金牙与湿润舌面之间建立尖锐的材质对撞，通过错位的旋转节奏驱动字母与胶囊在口腔空间内游离。",
+  "Double Nine": "视觉核心围绕手势与数字「9」的对称构图展开：两侧留出负空间承托中心手势，背景以群青肌理压实色彩张力；唱片抽出一半时，黑胶圆弧与封套右侧数字自然咬合，形成实体与平面的结构呼应。",
+  "Tunnel Chase": "在低照度隧道场景中，车身结构主要依靠运动高光建立辨识。设计以连续掠过钣金的条状反光作为主光源，依次勾勒出轮拱、腰线与尾灯轮廓，强化高速追逐的体量与速度感。",
+  "Plankton": "以一正一倒的双头构图建立镜像秩序：细密丝线在眉骨与颧骨处聚合成形，至额部渐次解构并随暗流牵引至另一端。画面倒置后，消散与生成互为因果，形成首尾循环的视觉闭环。",
 };
  const chapters=[
   [
     "澳门国庆牌楼回顾展",
     "2024 年 9 月，澳门市政署画廊",
-    "我负责这次展览的整体设计。展出的老照片和设计图记录了上世纪四十年代末至七十年代初，澳门各区为庆祝国庆而搭建的临时牌楼。我把展览的入口也设计成一座牌楼，让观众从它下面走过，再到展厅里看它在街道上的样子。"
+    "主导此次回顾展的整体视觉与展陈空间设计。展览以 1940 年代末至 1970 年代初的历史照片与设计图纸为脉络，梳理澳门各区国庆牌楼的演变。入口直接化用传统牌楼结构，让观众先亲身穿过门楼，再步入展厅回望它在旧日街景中的尺度。"
   ],
   [
     "从海报到入口",
     "入口立面与现场搭建",
-    "海报把不同时期的牌楼放在同一条街景里。到了画廊入口，我把展名放在门楣正中，保留两侧的对称立柱和顶部的旗饰。观众从走廊转过来，隔着一段距离就能读到展名。"
+    "主海报将不同年代的牌楼重组为一条跨越时间的城市街景；落至画廊门头，展名居于门楣正中，延续对称立柱与顶部旗饰制式，确保观众从走廊远端转入时即建立清晰的入口辨识。"
   ],
   [
     "同一条街，不同年份",
     "街景对照与牌楼模型",
-    "我把同一地点的照片排在一起，方便观众比较牌楼的轮廓、题字和装饰。展墙前的模型补上了黑白照片里很难看清的色彩和结构，观众走到侧面，还能看到正面照片里藏起来的厚度。"
+    "展墙按街区地点归类历年影像，方便观众直观对照牌楼轮廓、题字与纹饰的年代变迁。展墙前配合实体比例模型，补足黑白照片缺失的色彩层次与建筑进深，侧视即可看清正面图录难以呈现的结构厚度。"
   ],
   [
     "搭牌楼的人",
     "竹架展陈与口述访谈",
-    "在工匠访谈这一段，我把照片和文字装在竹架上，刻意露出绑扎的节点。影像区留出一面墙播放口述访谈，观众可以一边听匠人讲搭建的过程，一边对照身旁的牌楼模型。"
+    "工匠纪实单元直接采用真实竹架承载图文展板，特意保留传统绑扎节点以呼应搭棚工艺。相邻影像区独立设墙播映口述访谈，令匠人叙述与身旁牌楼模型互为参照。"
   ],
   [
     "城市寻楼",
     "互动地图与户外展板",
-    "最后一个展区以澳门地图收尾。观众可以从熟悉的街名出发，在图上找到旧牌楼的位置。走到户外，街区展板用同样的图文编排，把历史照片带回今天的城市。"
+    "终章以澳门街区互动地图收尾，引导观众从日常熟悉的街道切入，定位历史牌楼的旧址坐标；展厅外延展同套图文体系的户外展板，将档案影像重新放回当代城市现场。"
   ]
 ];
  const toolbar=box.querySelector('.art-tools'),media=box.querySelector('.art-media');
@@ -209,6 +207,7 @@
    const print=full.querySelector('.film-print')||media.querySelector('.film-print');
    if(print)(zoom.open&&index===0?full:media).append(print);
    mirror.hidden=!plays;
+   labelScreen();
    placeSound();
    mirrorState();
    box.dispatchEvent(new CustomEvent('artzoom',{detail:zoom.open&&index!==0}));
@@ -236,10 +235,39 @@
   if(!zoom.open)zoom.showModal();
   zoomMedia();
  }
- lead.onclick=event=>{event.stopPropagation();focusImage(0)};
+ function labelScreen(){
+  for(const [button,other] of [[lead,'查看大图'],[full,'返回系列']]){
+   const clip=button.querySelector('video');
+   button.setAttribute('aria-label',clip?(clip.paused?'播放影片':'暂停影片'):other);
+   if(button===lead){
+    if(clip)lead.removeAttribute('aria-haspopup');
+    else lead.setAttribute('aria-haspopup','dialog');
+   }
+  }
+ }
+ for(const evt of ['play','pause','ended']){
+  for(const container of [media,full])container.addEventListener(evt,labelScreen,true);
+ }
+ function wireOriginal(){
+  labelScreen();
+  if(!media.querySelector('video'))return;
+  const label=cover.querySelector('.stage-base span:last-child,.gold-base span:last-child,.seed-data span:last-child');
+  if(!label)return;
+  const view=document.createElement('button');
+  view.type='button';view.className='series-original';
+  view.textContent=label.textContent+(label.closest('.seed-data')?' ↗':'');
+  view.setAttribute('aria-label','查看影片');view.setAttribute('aria-haspopup','dialog');
+  view.onclick=()=>focusImage(0);
+  label.replaceWith(view);
+ }
+ lead.onclick=event=>{
+  event.stopPropagation();
+  if(media.querySelector('video'))motion.click();else focusImage(0);
+ };
  back.onclick=()=>focusImage(index-1);
  forward.onclick=()=>focusImage(index+1);
- dismiss.onclick=zoom.querySelector('.series-full').onclick=()=>zoom.close();
+ dismiss.onclick=()=>zoom.close();
+ full.onclick=()=>full.querySelector('video')?motion.click():zoom.close();
  zoom.onkeydown=e=>{
   if(['ArrowLeft','ArrowRight'].includes(e.key)){
    e.preventDefault();focusImage(index+(e.key==='ArrowRight'?1:-1));
@@ -252,9 +280,9 @@
   if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.4)focusImage(index+Math.sign(-dx));
   gesture=null;
  },{passive:true});
- let disposeFold,festival;
+ let disposeFold,festival,disposePlayer;
  function clearProject(){
-  plates.querySelector('.project-film')?.pause();
+  disposePlayer?.();disposePlayer=null;
   disposeFold?.();
   disposeFold=null;
   festival?.destroy();festival=null;
@@ -270,22 +298,47 @@
   video.poster=dir+project.poster+'.webp';
   video.src=dir+project.film;
   video.setAttribute('aria-label',project.label);
-  for(const type of ['touchstart','touchend','keydown'])video.addEventListener(type,e=>e.stopPropagation());
   const player=document.createElement('div');
   player.className='project-player';
+  for(const type of ['touchstart','touchend','keydown'])player.addEventListener(type,e=>e.stopPropagation());
   const start=document.createElement('button');
   start.type='button';start.className='project-play';
   start.setAttribute('aria-label',project.label);
-  start.innerHTML='<span><svg viewBox="0 0 20 20" aria-hidden="true"><path fill="currentColor" d="M5 2l13 8-13 8z"/></svg>'+(project.folder==='chainisle'?'01:03':'00:23')+'</span>';
-  start.onclick=()=>{
-   start.hidden=true;video.controls=true;
-   video.focus({preventScroll:true});
-   video.play().catch(()=>{
-    if(!video.isConnected)return;
-    video.controls=false;start.hidden=false;start.focus({preventScroll:true});
-   });
+  const bar=document.createElement('div');
+  bar.className='film-controls';
+  video.tabIndex=-1;
+  player.append(video,start,bar);plates.append(player);
+  function retry(){
+   video.tabIndex=-1;start.hidden=false;
+   if(player.contains(document.activeElement))start.focus({preventScroll:true});
+  }
+  function load(){if(video.error)video.load()}
+  function play(){
+   load();start.hidden=true;video.tabIndex=0;
+   video.play().catch(e=>{if(e.name!=='AbortError')retry()});
+  }
+  const controls=bindFilmControls(player,{
+   load,play,pause:()=>video.pause(),
+   expand(on){
+    if(!on){if(document.fullscreenElement===player)document.exitFullscreen();return}
+    if(player.requestFullscreen&&document.fullscreenEnabled)player.requestFullscreen().catch(()=>video.webkitEnterFullscreen?.());
+    else video.webkitEnterFullscreen?.();
+   }
+  });
+  const expanded=()=>controls.sizeState(document.fullscreenElement===player);
+  player.addEventListener('fullscreenchange',expanded);
+  video.addEventListener('error',retry);
+  start.onclick=()=>{play();video.focus({preventScroll:true})};
+  const offscreen=new IntersectionObserver(([entry])=>{
+   if(entry.intersectionRatio<.2&&!document.fullscreenElement&&!video.webkitDisplayingFullscreen)video.pause();
+  },{threshold:.2});
+  offscreen.observe(player);
+  const background=()=>{if(document.hidden)video.pause()};
+  document.addEventListener('visibilitychange',background);
+  disposePlayer=()=>{
+   offscreen.disconnect();document.removeEventListener('visibilitychange',background);
+   video.pause();controls.destroy();
   };
-  player.append(video,start);plates.append(player);
   if(project.folder==="chainisle")festival=window.festivalInteractions(section,dir);
   let n=0;
   for(const [heading,kicker,copy,photos,interaction] of project.chapters){
@@ -410,6 +463,7 @@
   const image=shot.querySelector('img'),name=image.dataset.work||image.alt;
   const first=image.dataset.lead||image.getAttribute('src');
   work=name;
+  box.dataset.filmTitle=zoom.dataset.filmTitle=name;
   media.querySelector('.film-print')?.remove();
   const print=shot.querySelector('.film-print');
   if(print)media.append(print.cloneNode(true));
@@ -426,14 +480,8 @@
   box.classList.toggle('panorama',ratio>=1.65||exhibit);
   box.classList.toggle('exhibition',exhibit);
   box.classList.toggle('renew',name==='RENEW');
-  const horse=name==='Red Horse', record=name==='Double Nine';
-  box.classList.toggle('horse-case',horse);
+  const record=name==='Double Nine';
   box.classList.toggle('record-case',record);
-  if(horse){
-   const type=document.createElement('span');type.className='film-print horse-type';type.lang='en';type.ariaHidden='true';
-   type.innerHTML='<span>DIVIDE &nbsp; / &nbsp; 42</span><b>Red<br><i>Horse</i></b><span>BEFORE THE STRIDE</span>';
-   media.append(type);
-  }
   box.classList.toggle('paired-plates',name==='Museum'||name==='A Waltz with Jellyfish');
   box.classList.toggle('plankton',name==='Plankton');
   box.classList.toggle('portrait',!single&&ratio<.92);
@@ -468,7 +516,7 @@
   };
   if(project)displayProject(project,textBlock);
   if(notes[name]){
-   const note=textBlock(name==='A Waltz with Jellyfish'?'故事':'设计思路',notes[name]);
+   const note=textBlock(name==='A Waltz with Jellyfish'?'故事梗概':'视觉阐述',notes[name]);
    if(name==='Medusa'){
     const notice=document.createElement('small');notice.textContent='含快速闪光';note.append(notice);
    }
@@ -477,9 +525,9 @@
   const plateSizes=[[1600,2400],[2800,2264],[1600,1200],[1600,1200],[2200,1650],[3200,1698],[2000,1500],[2300,1534],[3000,1658],[2300,1726],[1880,1646],[2400,1800],[2400,1800],[3000,2272],[1920,1080]];
   if(!project)art.slice(1).forEach((file,i)=>{
    if(name==='RENEW'&&i===0)
-    textBlock('把五个字母变成路标','我主导了澳门圣公会这场预防成瘾展览的视觉设计。入口处，RENEW 的五个字母从上往下排，每个字母都有自己的颜色。走进展厅，路标上的一小块绿色就展开成了整面墙。','澳门圣公会 · 2024').classList.add('exhibition-intro');
+    textBlock('以字母色彩构建空间导视','主导澳门圣公会《心之所向 · 平衡之境》预防成瘾展览的整体视觉设计。入口将「RENEW」五个字母纵向排布并分别赋予独立色相；步入展厅后，导视标牌上的色彩编码逐一放大为对应展区的空间主色调。','澳门圣公会 · 2024').classList.add('exhibition-intro');
    if(name==='RENEW'&&i===5)
-    textBlock('从展墙到手边','在展厅里，颜色帮人找路。翻开场刊，颜色又把人带回刚刚走过的地方。走到黄色和绿色的展区，翻到相同颜色的两页，就能在空白处写下自己的答案。','通道与印刷品');
+    textBlock('展墙与场刊的视觉闭环','动线通道以折线色带串联起不同展区，同一视觉语言微缩延续至互动场刊封面与内页。色彩体系兼顾现场寻路与纸面索引功能，观众在对应色区翻开同色跨页，即可记录互动反馈。','通道与印刷品');
    if(name==='Macao'&&offsets.includes(i)){
     const part=offsets.indexOf(i),[heading,kicker,copy]=chapters[part];
     const note=textBlock(heading,copy,kicker);
@@ -523,9 +571,9 @@
     }
    }
    btn.onclick=()=>focusImage(i+1);
-   if(horse||record){
+   if(record){
     const label=document.createElement('span');
-    label.textContent=(horse?['原作','侧光习作','海报设计','海报与画卡 · 概念样机']:['群青底纹','唱片封套设计','黑胶唱片 · 概念样机'])[i];
+    label.textContent=['群青底纹','唱片封套设计','黑胶唱片 · 概念样机'][i];
     text.append(label);picture.alt=label.textContent;figure.className='edition-'+i;
    }
    if(name==='A Waltz with Jellyfish'&&i===2){
@@ -565,6 +613,7 @@
   if(!opener)archivePosition={top:scrollY,width:innerWidth,card:event.detail};
   opener??=event.detail.querySelector(".sheet-art");
   display(event.detail);
+  wireOriginal();
   const hash=pathFor(work);
   if(!origin)origin=location.hash.startsWith('#series/')?'#sheets':location.hash||'#';
   if(navigating||location.hash===hash)return;
@@ -606,6 +655,7 @@
    }
    return;
   }
+  if(btn.matches('a[href]')){location.replace(btn.href);return}
   navigating=true;
   if(!btn.isConnected||btn.closest('[hidden]'))document.querySelector('.sheet-clear').click();
   if(!box.open){btn.scrollIntoView({block:'center',behavior:'instant'});btn.focus({preventScroll:true})}

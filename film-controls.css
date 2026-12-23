@@ -1,5 +1,5 @@
 /* Controls sit on the moving image in both case templates. */
-:is(#ox, #top) .film-controls {
+:is(#ox, #top, .series-view) .film-controls {
   position:absolute;
   inset:auto 0 0;
   z-index:3;
@@ -12,8 +12,8 @@
   transition:opacity .2s ease;
   pointer-events:none;
 }
-:is(#ox, #top) .film-controls > *{pointer-events:auto}
-:is(#ox, #top) .film-controls button {
+:is(#ox, #top, .series-view) .film-controls > *{pointer-events:auto}
+:is(#ox, #top, .series-view) .film-controls button {
   display:grid;
   place-items:center;
   width:44px;
@@ -24,10 +24,10 @@
   color:inherit;
   transition:background-color .16s ease;
 }
-:is(#ox, #top) .film-controls svg{width:22px;height:22px;display:block}
-:is(#ox, #top) .film-controls button:is(:hover,:focus-visible,[aria-expanded=true]){background:rgb(255 255 255/.16)}
+:is(#ox, #top, .series-view) .film-controls svg{width:22px;height:22px;display:block}
+:is(#ox, #top, .series-view) .film-controls button:is(:hover,:focus-visible,[aria-expanded=true]){background:rgb(255 255 255/.16)}
 .film-controls .elapsed{font:500 14px/1 var(--reading,Arial,sans-serif);letter-spacing:.02em;font-variant-numeric:tabular-nums;min-width:3.1em}
-:is(#ox, #top) .film-controls input {
+:is(#ox, #top, .series-view) .film-controls input {
   appearance:none;
   flex:1 1 0%;
   width:0;
@@ -40,16 +40,25 @@
   touch-action:pan-y;
   background:linear-gradient(to right,#ff3929 var(--played,0%),#ffffff80 var(--played,0%)) center/100% 3px no-repeat;
 }
-:is(#ox, #top) .film-controls input::-webkit-slider-thumb{appearance:none;width:10px;height:10px;border:0;background:#ff3929;border-radius:0}
-:is(#ox, #top) .film-controls input::-moz-range-thumb{width:10px;height:10px;border:0;background:#ff3929;border-radius:0}
-:is(#ox, #top) .film-idle .film-controls{opacity:0}
-:is(#ox, #top) .film-idle .film-controls > *{pointer-events:none}
-:is(#ox, #top) .film-controls :focus-visible{outline:2px solid #fff;outline-offset:-3px}
+:is(#ox, #top, .series-view) .film-controls input::-webkit-slider-thumb{appearance:none;width:10px;height:10px;border:0;background:#ff3929;border-radius:0}
+:is(#ox, #top, .series-view) .film-controls input::-moz-range-thumb{width:10px;height:10px;border:0;background:#ff3929;border-radius:0}
+:is(#ox, #top, .series-view) .film-idle .film-controls{opacity:0}
+:is(#ox, #top, .series-view) .film-idle .film-controls > *{pointer-events:none}
+:is(#ox, #top, .series-view) .film-controls :focus-visible{outline:2px solid #fff;outline-offset:-3px}
 @media(max-width:680px){
-  :is(#ox, #top) .film-controls{gap:0;padding:24px 3px 2px}
-  :is(#ox, #top) .film-controls svg{width:19px;height:19px}
+  :is(#ox, #top, .series-view) .film-controls{gap:0;padding:24px 3px 2px}
+  :is(#ox, #top, .series-view) .film-controls svg{width:19px;height:19px}
   .film-controls .elapsed{font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){
-  :is(#ox, #top) .film-controls,:is(#ox, #top) .film-controls button{transition:none}
+  :is(#ox, #top, .series-view) .film-controls,:is(#ox, #top, .series-view) .film-controls button{transition:none}
+}
+
+:is(#ox, #top, .series-view) .project-player:has(.project-play:not([hidden])) .film-controls{display:none}
+.series-view .project-player:fullscreen{width:100%;height:100%;margin:0;background:#000}
+.series-view .project-player:fullscreen .project-film{object-fit:contain}
+@media(hover:hover) and (pointer:fine) and (forced-colors:none){
+ :is(#ox,#top,.series-view) .film-controls button.play:not(:focus-visible){
+   position:absolute;clip-path:inset(50%);width:1px;height:1px;pointer-events:none
+ }
 }

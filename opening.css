@@ -18,9 +18,7 @@ body.with-opening.at-opening #folio-nav:not(:focus-within),body.with-opening.at-
 #top .theater .opening-tools{display:none}
 .with-opening #ox .case-title{scroll-margin-top:0}
 @media(prefers-reduced-motion:no-preference){
- .project-opening,.with-opening #top .cinema:not(.theater){animation:open-film .7s cubic-bezier(.65,0,.12,1)}
  .project-opening .opening-word span{animation:open-type .8s .18s cubic-bezier(.19,.8,.19,1) backwards}
- @keyframes open-film{from{clip-path:inset(7% 5%)}to{clip-path:inset(0)}}
  @keyframes open-type{from{opacity:0;translate:0 22px}}
 }
 @media(prefers-reduced-motion:reduce){.with-opening #folio-nav,.with-opening #folio-foot{transition:none}}

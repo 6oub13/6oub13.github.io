@@ -8,6 +8,7 @@
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  const tags=works.flatMap(work=>[...work.querySelectorAll('[data-tag]')]);
  const art=work=>work.querySelector('.sheet-art');
+ const preview=button=>button.dataset.preview||button.dataset.motion;
  const tagNames={merch:'品牌周边',commercial:'商业项目',2026:'2026',exhibition:'展览设计',2024:'2024',study:'习作',personal:'个人创作',divide:'DIVIDE','3d':'3D',poster:'海报',motion:'动态',film:'短片',scene:'场景'};
  let selected='';
  const pad=n=>String(n).padStart(2,'0');
@@ -27,7 +28,7 @@
    // Keep a Chinese source for language.js, even when filtering in English.
    clear.querySelector('span').textContent=tagNames[selected]||'';
    total.textContent=visible.length===1?'01':'01 — '+pad(visible.length);
-   toggle.hidden=!visible.some(work=>art(work).dataset.motion);
+   toggle.hidden=!visible.some(work=>preview(art(work)));
    layout();
    (selected?clear:art(works[0])).focus({preventScroll:true});
    root.scrollIntoView({block:'start',behavior:'instant'});
@@ -41,7 +42,7 @@
  }
  // Keep the still underneath until the corresponding film has decoded.
  // The same video moves into the lightbox, preserving the current frame.
- let paused=reduced.matches, enlarged=null, viewingStill=false;
+ let paused=reduced.matches, filmPaused=paused, enlarged=null, viewingStill=false;
  const clips=new Map(), visible=new Set();
  // Grid previews and deep links stay quiet. A deliberate click opens the film with sound.
  let clicked=null;
@@ -57,29 +58,37 @@
  dialog.setAttribute('aria-label','浏览作品');
  function sync(){
    for(const [work,video] of clips){
-     const play=!document.hidden&&!paused&&(dialog.open?!viewingStill&&enlarged===work:!!art(work).dataset.motion&&visible.has(work)&&!work.hidden);
+     const button=art(work);
+     const play=!document.hidden&&(dialog.open
+      ? !filmPaused&&!viewingStill&&enlarged===work&&!button.dataset.preview
+      : !paused&&visible.has(work)&&!work.hidden&&preview(button));
      if(!play){video.pause();continue}
      if(!video.hasAttribute('src')){
-       const src=art(work).dataset.film||art(work).dataset.motion;
+       const src=button.dataset.film||preview(button);
        if(window.attachSeriesFilm)window.attachSeriesFilm(video,src);
        else video.src=src;
      }
      if(video.paused||video===clips.get(enlarged))video.play().catch(error=>{
-       if(error.name!=='NotAllowedError'||video.muted||!dialog.open||work!==enlarged||viewingStill||paused)return;
+       if(error.name!=='NotAllowedError'||video.muted||!dialog.open||work!==enlarged||viewingStill||filmPaused)return;
        video.muted=true;
-       video.play().catch(()=>setPaused(true));
+       video.play().catch(()=>setFilmPaused(true));
      });
    }
  }
+ function paint(key,state){
+   key.setAttribute('aria-pressed',String(state));
+   key.setAttribute('aria-label',state?'播放画廊动画':'暂停画廊动画');
+ }
  function setPaused(state){
-   paused=state;
-   for(const key of [toggle,largeToggle]){
-     key.setAttribute('aria-pressed',String(paused));
-     key.setAttribute('aria-label',paused?'播放画廊动画':'暂停画廊动画');
-   }
+   paused=state;paint(toggle,paused);
+   if(!dialog.open)filmPaused=state;
    sync();
  }
- toggle.onclick=largeToggle.onclick=()=>setPaused(!paused);
+ function setFilmPaused(state){
+   filmPaused=state;paint(largeToggle,state);sync();
+ }
+ toggle.onclick=()=>setPaused(!paused);
+ largeToggle.onclick=()=>setFilmPaused(!filmPaused);
  const viewport=new IntersectionObserver(entries=>{
    for(const e of entries){
      const work=e.target.closest('figure');
@@ -89,7 +98,7 @@
  });
  for(const work of works){
    const button=art(work);
-   if(!button.dataset.motion&&!button.dataset.film)continue;
+   if(!preview(button)&&!button.dataset.film)continue;
    const v=document.createElement('video');
    v.muted=v.defaultMuted=v.loop=v.playsInline=true;
    if(button.hasAttribute('data-soundtrack'))v.setAttribute('data-soundtrack','');
@@ -97,23 +106,25 @@
    v.setAttribute('aria-hidden','true');
    v.onplaying=()=>v.classList.add('ready');
    v.onerror=()=>v.classList.remove('ready');
-   if(button.dataset.motion)button.append(v);
+   if(preview(button))button.append(v);
    clips.set(work,v);
    viewport.observe(button);
  }
  function enlarge(work){
-   if(clips.has(enlarged)){
+   if(clips.has(enlarged)&&!art(enlarged).dataset.preview){
      const video=clips.get(enlarged),button=art(enlarged);
      video.muted=true;
      if(button.dataset.motion)button.append(video);
      else {video.pause();video.remove();}
    }
    enlarged=work;
-   largeToggle.hidden=!clips.has(work);
+   largeToggle.hidden=!clips.has(work)||!!art(work).dataset.preview;
    if(!largeToggle.hidden){
      const clip=clips.get(work);
+     filmPaused=clicked!==work&&paused;
+     paint(largeToggle,filmPaused);
      media.append(clip);
-     clip.muted=!(clicked===work&&clip.hasAttribute('data-soundtrack')&&!paused);
+     clip.muted=!(clicked===work&&clip.hasAttribute('data-soundtrack')&&!filmPaused);
    }
    sync();
  }
@@ -121,7 +132,7 @@
  dialog.addEventListener('artchange',e=>enlarge(e.detail));
  dialog.addEventListener('close',()=>enlarge(null));
  document.addEventListener('visibilitychange',sync);
- reduced.addEventListener('change',()=>{setPaused(reduced.matches)});
+ reduced.addEventListener('change',()=>{setPaused(reduced.matches);setFilmPaused(reduced.matches)});
  total.textContent='01 — '+pad(works.length);
  layout();
  setPaused(paused);

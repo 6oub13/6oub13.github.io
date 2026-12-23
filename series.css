@@ -199,10 +199,10 @@ dialog.series-view[open],dialog.series-zoom[open]{
 .exhibition .project-film{display:block;width:100%;height:100%;object-fit:contain}
 .series-view .project-play{display:flex;position:absolute;inset:0;align-items:end;justify-content:end;cursor:pointer}
 .series-view .project-play[hidden]{display:none}
-.project-play span{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;margin:clamp(12px,2vw,32px);font-size:clamp(13px,1vw,17px);font-variant-numeric:tabular-nums;background:rgba(10,10,10,.84);color:#f6f4ed;transition:color .18s}
-.project-play svg{width:16px;height:16px}
-.project-play:is(:hover,:focus-visible) svg{color:var(--action,#ff3925)}
-@media(max-width:500px){.project-play span{min-height:36px;gap:6px;padding:0 10px}}
+.series-view .series-original{font:inherit;letter-spacing:inherit;pointer-events:auto;cursor:zoom-in;min-height:44px;margin-block:-12px}
+.series-view .series-original:is(:hover,:focus-visible){color:var(--action)}
+.series-view .gold-base .series-original{text-align:right}
+.series-view .seed-data .series-original{white-space:nowrap}
 
 .fold-paper::before{bottom:3%;transform:translateZ(-2px);box-shadow:0 1.3vw 2.4vw 3px #26323050}
 .fold-paper.closed::before{inset:2% 34%;transform:translateZ(-2px)}

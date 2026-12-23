@@ -28,16 +28,16 @@
 #sheets .sheet-art{display:block;position:relative;width:100%;cursor:pointer;background:#141413;line-height:0}
 #sheets .sheet-art img{display:block;width:100%;height:auto}
 
-#sheets .sheet-art[data-motion]{overflow:hidden;transform:translateZ(0)}
+#sheets .sheet-art:is([data-motion],[data-preview]){overflow:hidden;transform:translateZ(0)}
 #sheets .sheet-art:has(video.ready) img{visibility:hidden}
-#sheets .sheet-art[data-motion] video{inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);max-width:none;object-fit:cover}
+#sheets .sheet-art:is([data-motion],[data-preview]) video{inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);max-width:none;object-fit:cover}
 #sheets .sheet-art video,.art-view .art-media video{
  position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;
 }
 #sheets .sheet-art video,.art-view .art-media video{opacity:0;transition:opacity .18s}
 #sheets .sheet-art video.ready,.art-view .art-media video.ready{opacity:1}
 #sheets figcaption{display:grid;justify-content:start;gap:clamp(6px,.45vw,9px);margin:clamp(13px,1.12vw,18px) 0 0;line-height:1.25}
-#sheets figcaption b{font-size:clamp(16px,1.08vw,22px);font-weight:480;letter-spacing:-.01em;color:var(--text);transition:color .2s ease}
+#sheets figcaption b{font-size:clamp(16px,1.08vw,22px);font-weight:480;letter-spacing:-.01em;color:var(--text);transition:color var(--cover-fade,.2s ease)}
 #sheets .sheet-art:is(:hover,:focus-visible)+figcaption b{color:var(--action)}
 #sheets figcaption span{display:flex;align-items:center;flex-wrap:wrap;gap:0 1.45em;font-size:var(--tag-size)}
 #sheets [data-tag]{
@@ -72,19 +72,28 @@
 /* Desaturate the cover only. Keep the original poster and video in the same colour space. */
 #work .piece picture,#sheets .sheet-art{
  isolation:isolate;filter:grayscale(1);
- transition:filter .38s ease,clip-path .32s var(--divide-card-ease,ease),transform .22s ease;
+ transition:filter var(--cover-fade,.38s ease),clip-path .32s var(--divide-card-ease,ease),transform .22s ease;
 }
 #work .piece picture::after{
  content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
- background:#ff3928;mix-blend-mode:overlay;opacity:var(--wash,0);transition:opacity .38s ease;
+ background:#ff3928;mix-blend-mode:overlay;opacity:var(--wash,0);transition:opacity var(--cover-fade,.38s ease);
 }
 #work .piece:is(:focus-visible,:active) picture,#sheets .sheet-art:is(:focus-visible,:active){
  filter:grayscale(0);
 }
 #work .piece:is(:focus-visible,:active) picture{--wash:.29}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+ #work .piece picture,#sheets .sheet-art,#sheets figcaption b{--cover-fade:.65s ease}
+ #work .piece:hover picture,#sheets .sheet-art:hover,#sheets .sheet-art:hover+figcaption b{
+  --cover-fade:1.6s cubic-bezier(.45,0,.35,1);
+ }
+}
 @media (hover:hover){
  #work .piece:hover picture,#sheets .sheet-art:hover{filter:grayscale(0)}
  #work .piece:hover picture{--wash:.29}
+}
+@media (hover:none){
+ #sheets .sheet-art:has(video.ready){filter:none}
 }
 @media (prefers-reduced-motion:reduce){
  #work .piece picture,#sheets .sheet-art,#work .piece picture::after{transition:none}

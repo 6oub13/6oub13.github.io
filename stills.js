@@ -12,13 +12,15 @@
  function show(i){
    current=(i+sequence.length)%sequence.length;
    const shot=sequence[current],src=shot.querySelector('img');
+   const page=shot.querySelector('a.sheet-art[href]');
+   if(page){location.assign(page.href);return}
    img.src=src.dataset.lead||src.src;img.alt=src.alt;
    box.querySelector('strong').textContent=shot.querySelector('figcaption').firstChild.textContent;
    prev.hidden=next.hidden=sequence.length<2;
    if(!box.open)box.showModal();
    box.dispatchEvent(new CustomEvent("artchange",{detail:shot}));
  }
- shots.forEach(shot=>shot.querySelector('button').onclick=()=>{
+ shots.filter(shot=>!shot.querySelector('a.sheet-art[href]')).forEach(shot=>shot.querySelector('button').onclick=()=>{
    sequence=shots.filter(item=>!item.hidden);
    show(sequence.indexOf(shot));
  });

@@ -14,8 +14,8 @@ window.mountGoldStudy=({box,section,shot,cover,plates,focusImage})=>{
  plates.innerHTML=`
   <section class="gold-intro">
    <div class="gold-index">01　/　${t('动态研究','Motion study')}</div>
-   <div><h2>${t('咬不住的四个字母','Four letters slip through.')}</h2>
-   <p>${t('我用铁丝把嘴缠了几圈，想看看它还能怎么说话。舌头一顶，铁丝就偏向一边。四个字母从牙缝里挤出来，最后一个 U 还挂在嘴角。','I wrapped wire around a mouth to see how it might still speak. A push of the tongue shifts the wire. Four letters squeeze through the teeth. The last one, a U, catches at the corner of the mouth.')}</p></div>
+   <div><h2>${t('束缚与逸出','Containment and release')}</h2>
+   <p>${t('微距镜头围绕缠绕铁丝的口腔构建视觉张力。随着舌面推动铁丝偏移，四个立体字母「F X X U」自齿缝间错位挤出，在极度局促的构图里形成对抗与释放的动态节奏。','A macro frame builds tension around a mouth bound in barbed wire. As the tongue shifts the wire aside, the sculpted letters F, X, X and U press past the teeth, turning a tight composition into a study of pressure and release.')}</p></div>
   </section>
   <div class="gold-pair">
    <figure><button type="button"><img src="assets/series/gold-front.webp" alt="${t('正面','Front view')}"></button><figcaption>02 / 03　${t('正面','Front view')}</figcaption></figure>
@@ -24,12 +24,12 @@ window.mountGoldStudy=({box,section,shot,cover,plates,focusImage})=>{
   <section class="gold-objects">
    <div class="gold-index">02　/　${t('字母与胶囊','Letters and capsules')}</div>
    <img src="assets/series/gold/characters.webp" alt="F X X U">
-   <p>${t('红色那颗翻了个身，蓝色那颗只挪了一小段。我把每颗胶囊的转速错开，让它们各自找出口。','The red capsule rolls over. The blue one barely shifts. I gave each capsule its own speed, as if each were looking for a way out.')}</p>
+   <p>${t('为红、蓝、绿三枚胶囊设定彼此错位的角速度与位移轨迹，避免群体动画陷入机械同步，让悬浮物件在短短六秒循环中维持轻重有致的视觉韵律。','Each capsule runs on an offset rotation speed and trajectory rather than moving in lockstep, giving the six-second loop an uneven, suspended rhythm.')}</p>
   </section>
   <section class="gold-surface">
    <div><div class="gold-index">03　/　${t('材质','Surfaces')}</div>
-   <h2>${t('光停在哪里','Where light catches')}</h2>
-   <p>${t('金牙上只留一线亮光。到了铁丝上，光被锈迹打断，再落到舌面，就碎成了细小的点。','A narrow highlight runs along the gold teeth. Corrosion breaks it up on the wire. On the tongue, it scatters into tiny points.')}</p></div>
+   <h2>${t('三重高光对照','Three specular registers')}</h2>
+   <p>${t('画面刻意拉开三种迥异的材质响应：镜面金牙保留锐利的线状高光，锈蚀铁丝用粗糙氧化层切碎反射，湿润舌面则将光线散射为细密的高光颗粒。','Lighting separates three distinct surface responses: a razor-sharp highlight tracks the polished gold teeth, oxidized patina breaks up specular reflection along the wire, and the damp tongue scatters light into fine micro-highlights.')}</p></div>
    <div class="gold-wipe" style="--cut:44%">
     <img src="assets/series/gold/finish.webp" alt=""><img src="assets/series/gold/plaster.webp" alt="">
     <span>${t('白模','Clay')}</span><span>${t('成品','Final')}</span>
@@ -164,12 +164,12 @@ window.mountInterwoven=({box,section,shot,cover,plates})=>{
    block.innerHTML='<small>'+index+'</small><h2>'+heading+'</h2><p>'+body+'</p>';
    return block;
  };
- plates.prepend(note(t('交织','Interwoven'),t('一根线松开之后','When a thread lets go'),
-  t('最先断的是左边那根细丝。它往回缩了一点，整副骨架就跟着偏了过去。剩下的线一根接一根地松开，藏在里面的两片薄壳才有了各自转身的余地。等丝线重新搭上，已经分不清哪一根原来属于谁。','One thread lets go on the left. It draws back a little and the whole frame tilts. As the other threads slacken, two shells nested inside each other find room to turn. By the time the ends meet again, I can no longer tell which strand belonged to which shell.')));
- images[1].after(note(t('材质','Material'),t('让光穿过骨架','Light through the frame'),
-  t('我把壳面做成灰白色，留一点珍珠的光泽。它转动时，亮边从一排小孔滑到下一排，背后的细丝才显出来。','I gave the shell a soft pearl finish. As it turns, a glint slips from one row of openings to the next, revealing the loose threads behind it.')));
- images[4].after(note(t('空间应用','In the passage'),t('把十二秒留在一段路上','Twelve seconds on foot'),
-  t('我把相连、分开、再接上的三个瞬间印在相邻的灯箱里。走过这段通道，灯箱之间的暗缝刚好让线断开。再走一步，下一幅里的线又接了上来。','I set three moments side by side in a passage. As you walk past, the dark seam between two lightboxes breaks a strand. One step further and the next frame picks it up.')));
+ plates.prepend(note(t('交织','Interwoven'),t('张力释放与重组','Tension, release and reassembly'),
+  t('整段 12 秒动态以张力失衡为起点：左侧牵引丝率先断裂回缩，打破骨架原有的对称平衡；其余细丝随之逐一松解，释放出内层嵌套薄壳的旋转空间，最终在漂移后重新咬合为新的联结结构。','The twelve-second sequence begins with a break in equilibrium. A filament on the left snaps and recoils, tilting the suspended frame; as the remaining strands slacken in sequence, two nested shells gain room to rotate before reconnecting into a new formation.')));
+ images[1].after(note(t('材质','Material'),t('微光与结构透视','Lustre and structural depth'),
+  t('外壳采用带微妙珠光质感的灰白半哑材质。随着形态缓转，边缘高光依次掠过孔洞阵列，借明暗反差把背后极细的张力丝线清晰衬托出来。','The shell carries a muted pearl-grey sheen. As the form rotates, rim light glides across each row of perforations, pulling the fine tension filaments behind it into clear relief.')));
+ images[4].after(note(t('空间应用','Spatial application'),t('以建筑分格切割时间','Cutting motion across space'),
+  t('将「相连、解离、重织」三个关键帧（Hold / Part / Join）延展为通道三联灯箱。观众沿墙步行经过时，灯箱间的黑色结构暗缝自然承担了剪辑切点的角色，把 12 秒动态转译为可步行的空间序列。','Three keyframes (Hold, Part and Join) extend into a triptych of corridor lightboxes. As viewers walk past, the dark architectural seams between frames act as physical edits, translating twelve seconds of motion into a spatial sequence.')));
  const end=images[7];
  const toTop=document.createElement('button');
  toTop.type='button';toTop.className='seed-up';toTop.textContent=t('回到首图　↑','Back to the first image　↑');

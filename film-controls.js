@@ -1,6 +1,7 @@
 // The case pages own autoplay and source selection. All film controls share one view.
 window.bindFilmControls = function (panel, {play, pause, expand, load, silent = false}) {
-  const video = panel.querySelector('video');
+  const video = panel.querySelector('video:not(.preview)');
+  const listeners = new AbortController();
   const controls = panel.querySelector('.film-controls');
   const format = time => [Math.floor(time / 60), Math.floor(time % 60)]
     .map(n => String(n).padStart(2, '0')).join(':');
@@ -124,7 +125,7 @@ window.bindFilmControls = function (panel, {play, pause, expand, load, silent = 
   });
   controls.addEventListener('pointerdown', () => {dragging = true;reveal()});
   for (const name of ['pointerup','pointercancel','lostpointercapture']) {
-    window.addEventListener(name, () => {if (dragging) {dragging = false;reveal()}});
+    window.addEventListener(name, () => {if (dragging) {dragging = false;reveal()}},{signal:listeners.signal});
   }
   for (const name of ['pointermove','pointerenter','focusin','click']) panel.addEventListener(name,e=>{if(e.pointerType!=='touch'||name==='click')reveal()});
   panel.addEventListener('focusout', () => requestAnimationFrame(reveal));
@@ -137,5 +138,5 @@ window.bindFilmControls = function (panel, {play, pause, expand, load, silent = 
     reveal();
   });
   playState();volumeState();clock();
-  return {sizeState,fill,reveal};
+  return {sizeState,fill,reveal,destroy(){listeners.abort();clearTimeout(timer)}};
 };
